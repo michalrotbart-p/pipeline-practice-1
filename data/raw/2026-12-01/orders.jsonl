@@ -1,0 +1,505 @@
+{"order_id": "O003120", "customer_id": "C0204", "amount": 86.29, "currency": "USD", "status": "completed", "created_at": "2026-12-01T04:21:03Z", "updated_at": "2026-12-01T05:37:03Z"}
+{"order_id": "O003215", "customer_id": "C0176", "amount": 45233, "currency": "jpy", "status": "completed", "created_at": "2026-12-01T02:37:57+02:00", "updated_at": "2026-12-01T01:00:57Z"}
+{"order_id": "O003336", "customer_id": "C0195", "amount": "509.11", "currency": "ils", "status": "completed", "created_at": "2026-12-01T08:07:33Z", "updated_at": "2026-12-01T08:48:33Z"}
+{"order_id": "O003099", "customer_id": "C0007", "amount": 817.33, "currency": "ILS", "status": "pending", "created_at": "2026-12-01T14:17:21-08:00", "updated_at": "2026-12-01T22:18:21Z"}
+{"order_id": "O003143", "customer_id": "C0063", "amount": 57.32, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T09:51:10-05:00", "updated_at": "2026-12-01T15:33:10Z"}
+{"order_id": "O003338", "customer_id": "C0167", "amount": 170.82, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T10:11:49-05:00", "updated_at": "2026-12-01T15:37:49Z"}
+{"order_id": "O000953", "customer_id": "C0056", "amount": 312.6, "currency": "USD", "status": "refunded", "created_at": "2026-11-12T19:58:46Z", "updated_at": "2026-12-01T11:45:43Z"}
+{"order_id": "O003062", "customer_id": "C0056", "amount": "333.32", "currency": "USD", "status": "completed", "created_at": "2026-12-01T04:17:08Z", "updated_at": "2026-12-01T04:58:08Z"}
+{"order_id": "O002110", "customer_id": "C0004", "amount": 478.56, "currency": "USD", "status": "refunded", "created_at": 1795513808000, "updated_at": "2026-12-01T14:28:32Z"}
+{"order_id": "O003178", "customer_id": "C0082", "amount": 174.99, "currency": "USD", "status": "refunded", "created_at": "2026-12-01T13:59:57Z", "updated_at": "2026-12-01T14:08:57Z"}
+{"order_id": "O003232", "customer_id": "C0058", "amount": 423.21, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 21:10:14", "updated_at": "2026-12-01T22:30:14Z"}
+{"order_id": "O003374", "customer_id": "C0038", "amount": 170.45, "currency": "usd", "status": "completed", "created_at": "2026-12-01T21:36:21Z", "updated_at": "2026-12-01T21:39:21Z"}
+{"order_id": "O003114", "customer_id": "C0069", "amount": 16496, "currency": " JPY ", "status": "completed", "created_at": 1796157537000, "updated_at": "2026-12-01T21:25:57Z"}
+{"order_id": "O003411", "customer_id": "C0152", "amount": 485.33, "currency": "USD", "status": "completed", "created_at": "2026-11-29T13:04:28-08:00", "updated_at": "2026-12-01T19:45:36Z"}
+{"order_id": "O003401", "customer_id": "C0092", "amount": "1446.08", "currency": "GBP", "status": "completed", "created_at": "2026-11-29T14:47:08Z", "updated_at": "2026-12-01T16:49:41Z"}
+{"order_id": "O003396", "customer_id": "C0133", "amount": 364.64, "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:51:11Z", "updated_at": "2026-12-01T17:19:11Z"}
+{"order_id": "O003197", "customer_id": "C0035", "amount": 324.92, "currency": "USD", "status": "pending", "created_at": "2026-12-01T16:42:01-05:00", "updated_at": "2026-12-01T21:43:01Z"}
+{"order_id": "O003268", "customer_id": "C0201", "amount": "220.75", "currency": " USD ", "status": "completed", "created_at": "2026-12-01T02:11:46Z", "updated_at": "2026-12-01T03:30:46Z"}
+{"order_id": "O003302", "customer_id": "C0027", "amount": 165.16, "currency": " GBP ", "status": "completed", "created_at": "2026-12-01T16:38:42+02:00", "updated_at": "2026-12-01T15:09:42Z"}
+{"order_id": "O003255", "customer_id": "C0051", "amount": "49.73", "currency": "USD", "status": "completed", "created_at": "2026-11-30T22:23:29-08:00", "updated_at": "2026-12-01T06:55:29Z"}
+{"order_id": "O003135", "customer_id": "C0185", "amount": "478.38", "currency": "USD", "status": "completed", "created_at": "2026-12-01T20:38:03Z", "updated_at": "2026-12-01T21:40:03Z"}
+{"order_id": "O003213", "customer_id": "C0049", "amount": "462.94", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T00:51:23Z", "updated_at": "2026-12-01T01:29:23Z"}
+{"order_id": "O003328", "customer_id": "C0027", "amount": 291.5, "currency": "gbp", "status": "completed", "created_at": "2026-12-01 22:53:26", "updated_at": "2026-12-01T23:53:26Z"}
+{"order_id": "O003022", "customer_id": "C0054", "amount": "288.05", "currency": "USD", "status": "completed", "created_at": "2026-12-01 20:04:21", "updated_at": "2026-12-01T20:30:21Z"}
+{"order_id": "O002292", "customer_id": "C0110", "amount": "130.39", "currency": "USD", "status": "completed", "created_at": "2026-11-18 17:46:38", "updated_at": "2026-11-18T18:14:38Z"}
+{"order_id": "O003023", "customer_id": "C0097", "amount": 228.31, "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:09:46Z", "updated_at": "2026-12-01T17:27:46Z"}
+{"order_id": "O003222", "customer_id": "C0111", "amount": 11.66, "currency": "USD", "status": "completed", "created_at": "2026-12-01 18:20:23", "updated_at": "2026-12-01T18:33:23Z"}
+{"order_id": "O003242", "customer_id": "C0088", "amount": 263.87, "currency": "EUR", "status": "completed", "created_at": "2026-11-30T23:16:25-08:00", "updated_at": "2026-12-01T07:26:25Z"}
+{"order_id": "O003042", "customer_id": "C0053", "amount": "148.26", "currency": "USD", "status": "completed", "created_at": "2026-11-30T20:05:52-05:00", "updated_at": "2026-12-01T02:15:52Z"}
+{"order_id": "O003202", "customer_id": "C0134", "amount": 285.4, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T22:48:21Z", "updated_at": "2026-12-01T22:52:21Z"}
+{"order_id": "O003106", "customer_id": "C0087", "amount": "252.87", "currency": "USD", "status": "completed", "created_at": 1796122932000, "updated_at": "2026-12-01T11:48:12Z"}
+{"order_id": "O003188", "customer_id": "C0140", "amount": 270.71, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T08:33:25Z", "updated_at": "2026-12-01T10:02:25Z"}
+{"order_id": "O003363", "customer_id": "C0011", "amount": "381.39", "currency": "usd", "status": "refunded", "created_at": "2026-12-01T19:42:11+02:00", "updated_at": "2026-12-01T18:40:11Z"}
+{"order_id": "O003276", "customer_id": "C0108", "amount": "20.49", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T01:03:05Z", "updated_at": "2026-12-01T02:33:05Z"}
+{"order_id": "O003263", "customer_id": "C0079", "amount": 49.08, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T08:38:49Z", "updated_at": "2026-12-01T08:44:49Z"}
+{"order_id": "O003288", "customer_id": "C0103", "amount": 160.91, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T15:17:03+02:00", "updated_at": "2026-12-01T14:19:03Z"}
+{"order_id": "O001477", "customer_id": "C0009", "amount": 1300.13, "currency": "USD", "status": "refunded", "created_at": "2026-11-23T23:03:23+09:00", "updated_at": "2026-12-01T21:14:08Z"}
+{"order_id": "O000772", "customer_id": "C0028", "amount": 479.23, "currency": "ILS", "status": "completed", "created_at": "2026-11-02T11:29:28-08:00", "updated_at": "2026-12-01T09:21:13Z"}
+{"order_id": "O003097", "customer_id": "C0002", "amount": 237.05, "currency": "USD", "status": "completed", "created_at": "2026-12-01T08:31:01Z", "updated_at": "2026-12-01T08:41:01Z"}
+{"order_id": "O000656", "customer_id": "C0074", "amount": "87.31", "currency": "GBP", "status": "completed", "created_at": 1794952739000, "updated_at": "2026-11-17T22:09:59Z"}
+{"order_id": "O000930", "customer_id": "C0139", "amount": 206.24, "currency": "EUR", "status": "refunded", "created_at": 1795270243000, "updated_at": "2026-12-01T08:15:43Z"}
+{"order_id": "O003137", "customer_id": "C0146", "amount": 305.81, "currency": "EUR", "status": "cancelled", "created_at": "2026-12-01T12:21:57-08:00", "updated_at": "2026-12-01T21:37:57Z"}
+{"order_id": "O003248", "customer_id": "C0202", "amount": 1511.19, "currency": "ils", "status": "completed", "created_at": "2026-12-01T17:15:00Z", "updated_at": "2026-12-01T17:25:00Z"}
+{"order_id": "O003335", "customer_id": "C0133", "amount": "646.14", "currency": "ILS", "status": "completed", "created_at": "2026-11-30T22:19:21-08:00", "updated_at": "2026-12-01T07:11:21Z"}
+{"order_id": "O003020", "customer_id": "C0016", "amount": 165.15, "currency": "eur", "status": "completed", "created_at": "2026-12-01T09:11:10+02:00", "updated_at": "2026-12-01T08:26:10Z"}
+{"order_id": "O003130", "customer_id": "C0035", "amount": 209.77, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T01:49:22Z", "updated_at": "2026-12-01T02:40:22Z"}
+{"order_id": "O003063", "customer_id": "C0012", "amount": "311.50", "currency": "USD", "status": "completed", "created_at": "2026-12-01T02:52:32Z", "updated_at": "2026-12-01T03:52:32Z"}
+{"order_id": "O002846", "customer_id": "C0078", "amount": 381.24, "currency": "USD", "status": "completed", "created_at": "2026-11-02T23:10:42Z", "updated_at": "2026-11-02T23:32:42Z"}
+{"order_id": "O003090", "customer_id": "C0105", "amount": 239.62, "currency": "EUR", "status": "completed", "created_at": 1796086887000, "updated_at": "2026-12-01T02:09:27Z"}
+{"order_id": "O003067", "customer_id": "C0206", "amount": 75.11, "currency": "GBP", "status": "pending", "created_at": "2026-12-01T20:26:03Z", "updated_at": "2026-12-01T21:55:03Z"}
+{"order_id": "O003224", "customer_id": "C0165", "amount": 451.45, "currency": "USD", "status": "completed", "created_at": "2026-12-01 06:08:38", "updated_at": "2026-12-01T07:34:38Z"}
+{"order_id": "O003077", "customer_id": "C0002", "amount": 306.34, "currency": "USD", "status": "completed", "created_at": "2026-12-01T13:12:11Z", "updated_at": "2026-12-01T14:27:11Z"}
+{"order_id": "O003258", "customer_id": "C0067", "amount": 427.52, "currency": "USD", "status": "refunded", "created_at": "2026-12-01T10:33:55Z", "updated_at": "2026-12-01T11:07:55Z"}
+{"order_id": "O003282", "customer_id": "C0082", "amount": "358.75", "currency": " USD ", "status": "completed", "created_at": "2026-12-01T04:56:43Z", "updated_at": "2026-12-01T06:22:43Z"}
+{"order_id": "O002749", "customer_id": "C0076", "amount": "160.58", "currency": "EUR", "status": "completed", "created_at": 1795330480000, "updated_at": "2026-11-22T07:18:40Z"}
+{"order_id": "O000331", "customer_id": "C0132", "amount": 42745, "currency": "jpy", "status": "refunded", "created_at": "2026-11-01 10:18:05", "updated_at": "2026-12-01T02:41:23Z"}
+{"order_id": "O001973", "customer_id": "C0064", "amount": "688.17", "currency": "ils", "status": "refunded", "created_at": "2026-11-16T16:38:10Z", "updated_at": "2026-12-01T11:47:28Z"}
+{"order_id": "O003117", "customer_id": "C0090", "amount": 410.18, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T00:30:00Z", "updated_at": "2026-12-01T01:17:00Z"}
+{"order_id": "O003079", "customer_id": "C0045", "amount": "645.82", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T04:48:17Z", "updated_at": "2026-12-01T05:59:17Z"}
+{"order_id": "O000937", "customer_id": "C0041", "amount": "427.91", "currency": "EUR", "status": "refunded", "created_at": "2026-11-30T15:47:38Z", "updated_at": "2026-12-01T10:26:57Z"}
+{"order_id": "O003223", "customer_id": "C0055", "amount": "78.15", "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:15:38Z", "updated_at": "2026-12-01T12:42:38Z"}
+{"order_id": "O003216", "customer_id": "C0180", "amount": "368.44", "currency": "USD", "status": "completed", "created_at": "2026-12-01 05:13:41", "updated_at": "2026-12-01T05:51:41Z"}
+{"order_id": "O003227", "customer_id": "C0112", "amount": 79.27, "currency": "eur", "status": "completed", "created_at": "2026-12-01T17:21:32Z", "updated_at": "2026-12-01T17:48:32Z"}
+{"order_id": "O003131", "customer_id": "C0163", "amount": "99.70", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T02:40:15Z", "updated_at": "2026-12-01T02:52:15Z"}
+{"order_id": "O003072", "customer_id": "C0048", "amount": 416.9, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T16:02:35Z", "updated_at": "2026-12-01T17:25:35Z"}
+{"order_id": "O001369", "customer_id": "C0037", "amount": "133.94", "currency": "USD", "status": "refunded", "created_at": "2026-11-25T02:36:52Z", "updated_at": "2026-12-01T21:17:51Z"}
+{"order_id": "O003237", "customer_id": "C0024", "amount": 7537.69, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T03:07:30Z", "updated_at": "2026-12-01T03:51:30Z"}
+{"order_id": "O003399", "customer_id": "C0094", "amount": 389.5, "currency": "USD", "status": "completed", "created_at": "2026-11-30T22:32:26-05:00", "updated_at": "2026-12-01T04:50:26Z"}
+{"order_id": "O003084", "customer_id": "C0179", "amount": 552.63, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T19:38:50Z", "updated_at": "2026-12-01T19:55:50Z"}
+{"order_id": "O003185", "customer_id": "C0169", "amount": 1462.16, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T07:52:55+02:00", "updated_at": "2026-12-01T06:36:55Z"}
+{"order_id": "O003068", "customer_id": "C0158", "amount": 347.52, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T17:33:10Z", "updated_at": "2026-12-01T18:32:10Z"}
+{"order_id": "O003315", "customer_id": "C0098", "amount": 54.84, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T07:30:05+02:00", "updated_at": "2026-12-01T06:51:05Z"}
+{"order_id": "O002795", "customer_id": "C0040", "amount": 298.96, "currency": "USD", "status": "completed", "created_at": "2026-11-06 09:38:48", "updated_at": "2026-11-06T10:04:48Z"}
+{"order_id": "O003230", "customer_id": "C0069", "amount": 211.57, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T22:48:31Z", "updated_at": "2026-12-01T23:29:31Z"}
+{"order_id": "O000878", "customer_id": "C0177", "amount": 1750.97, "currency": "ILS", "status": "completed", "created_at": "2026-11-18T20:25:22-05:00", "updated_at": "2026-11-19T02:29:22Z"}
+{"order_id": "O003264", "customer_id": "C0164", "amount": 155.71, "currency": "USD", "status": "cancelled", "created_at": 1796158642000, "updated_at": "2026-12-01T21:24:22Z"}
+{"order_id": "O003236", "customer_id": "C0162", "amount": "1185.74", "currency": "USD", "status": "completed", "created_at": "2026-12-01T00:57:29Z", "updated_at": "2026-12-01T01:05:29Z"}
+{"order_id": "O003274", "customer_id": "C0108", "amount": "489.46", "currency": "USD", "status": "completed", "created_at": 1796165373000, "updated_at": "2026-12-01T23:02:33Z"}
+{"order_id": "O003198", "customer_id": "C0030", "amount": 433.72, "currency": "USD", "status": "completed", "created_at": "2026-12-01 11:38:22", "updated_at": "2026-12-01T12:34:22Z"}
+{"order_id": "O000931", "customer_id": "C0004", "amount": 262.57, "currency": "EUR", "status": "refunded", "created_at": "2026-11-06T15:26:07Z", "updated_at": "2026-12-01T14:30:26Z"}
+{"order_id": "O003032", "customer_id": "C0171", "amount": "430.03", "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:03:17Z", "updated_at": "2026-12-01T03:59:17Z"}
+{"order_id": "O003241", "customer_id": "C0108", "amount": 363.88, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T08:21:49-05:00", "updated_at": "2026-12-01T14:31:49Z"}
+{"order_id": "O003295", "customer_id": "C0044", "amount": 370.01, "currency": "usd", "status": "completed", "created_at": "2026-12-01T11:46:16Z", "updated_at": "2026-12-01T13:08:16Z"}
+{"order_id": "O003001", "customer_id": "C0184", "amount": 176.22, "currency": "USD", "status": "completed", "created_at": "2026-12-01T13:44:47Z", "updated_at": "2026-12-01T14:15:47Z"}
+{"order_id": "O003393", "customer_id": "C0202", "amount": "63.80", "currency": "EUR", "status": "completed", "created_at": "2026-12-01 17:52:42", "updated_at": "2026-12-01T19:20:42Z"}
+{"order_id": "O000527", "customer_id": "C0096", "amount": 414.94, "currency": "USD", "status": "refunded", "created_at": 1795159882000, "updated_at": "2026-12-01T07:31:00Z"}
+{"order_id": "O003061", "customer_id": "C0190", "amount": 252.9, "currency": "USD", "status": "completed", "created_at": "2026-12-01T04:39:23-05:00", "updated_at": "2026-12-01T10:46:23Z"}
+{"order_id": "O000658", "customer_id": "C0029", "amount": 1896.77, "currency": "USD", "status": "refunded", "created_at": "2026-11-30T00:13:53Z", "updated_at": "2026-12-01T16:32:05Z"}
+{"order_id": "O003125", "customer_id": "C0210", "amount": 263.91, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T00:53:49-05:00", "updated_at": "2026-12-01T07:17:49Z"}
+{"order_id": "O000123", "customer_id": "C0175", "amount": 205.58, "currency": "GBP", "status": "refunded", "created_at": "2026-11-01T15:53:48+09:00", "updated_at": "2026-12-01T17:09:03Z"}
+{"order_id": "O003168", "customer_id": "C0170", "amount": 50.77, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T01:05:05Z", "updated_at": "2026-12-01T02:04:05Z"}
+{"order_id": "O001425", "customer_id": "C0021", "amount": "226.44", "currency": "EUR", "status": "refunded", "created_at": "2026-11-25T08:01:48Z", "updated_at": "2026-12-01T11:53:05Z"}
+{"order_id": "O003345", "customer_id": "C0036", "amount": "373.87", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:30:43-05:00", "updated_at": "2026-12-01T16:36:43Z"}
+{"order_id": "O003382", "customer_id": "C0111", "amount": 202.38, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T04:05:36Z", "updated_at": "2026-12-01T04:59:36Z"}
+{"order_id": "O003087", "customer_id": "C0093", "amount": 294.64, "currency": "USD", "status": "completed", "created_at": "2026-12-01T20:29:37Z", "updated_at": "2026-12-01T21:25:37Z"}
+{"order_id": "O003414", "customer_id": "C0147", "amount": "44.94", "currency": "USD", "status": "completed", "created_at": "2026-11-29T21:59:10Z", "updated_at": "2026-12-01T18:03:13Z"}
+{"order_id": "O001212", "customer_id": "C0021", "amount": 61686, "currency": "JPY", "status": "refunded", "created_at": 1795095426000, "updated_at": "2026-12-01T23:21:48Z"}
+{"order_id": "O003350", "customer_id": "C0208", "amount": 465.7, "currency": "ILS", "status": "completed", "created_at": "2026-12-01 06:18:27", "updated_at": "2026-12-01T07:33:27Z"}
+{"order_id": "O003322", "customer_id": "C0206", "amount": "37.88", "currency": "eur", "status": "completed", "created_at": "2026-12-01 03:50:42", "updated_at": "2026-12-01T04:11:42Z"}
+{"order_id": "O003093", "customer_id": "C0169", "amount": 341.3, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T06:08:05Z", "updated_at": "2026-12-01T07:26:05Z"}
+{"order_id": "O002618", "customer_id": "C0200", "amount": "41.49", "currency": " USD ", "status": "refunded", "created_at": "2026-11-11T08:10:54-08:00", "updated_at": "2026-12-01T12:27:27Z"}
+{"order_id": "O003054", "customer_id": "C0119", "amount": 1412.73, "currency": "ILS", "status": "cancelled", "created_at": "2026-12-01T02:55:28Z", "updated_at": "2026-12-01T03:30:28Z"}
+{"order_id": "O001447", "customer_id": "C0155", "amount": 5.02, "currency": "GBP", "status": "refunded", "created_at": "2026-11-15T21:42:57Z", "updated_at": "2026-12-01T03:50:12Z"}
+{"order_id": "O000628", "customer_id": "C0084", "amount": "28.72", "currency": "EUR", "status": "refunded", "created_at": 1795433002000, "updated_at": "2026-12-01T18:51:51Z"}
+{"order_id": "O000167", "customer_id": "C0079", "amount": 408.85, "currency": " USD ", "status": "refunded", "created_at": 1795145245000, "updated_at": "2026-12-01T01:45:17Z"}
+{"order_id": "O000404", "customer_id": "C0100", "amount": "105.50", "currency": "USD", "status": "refunded", "created_at": "2026-11-22T09:11:50Z", "updated_at": "2026-12-01T16:59:51Z"}
+{"order_id": "O003320", "customer_id": "C0203", "amount": "2511.21", "currency": "USD", "status": "completed", "created_at": "2026-12-01 11:06:14", "updated_at": "2026-12-01T11:56:14Z"}
+{"order_id": "O003231", "customer_id": "C0074", "amount": 186.49, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:48:40Z", "updated_at": "2026-12-01T10:59:40Z"}
+{"order_id": "O000235", "customer_id": "C0018", "amount": 133.25, "currency": " EUR ", "status": "completed", "created_at": "2026-11-18T12:52:11Z", "updated_at": "2026-11-18T12:53:11Z"}
+{"order_id": "O003211", "customer_id": "C0185", "amount": 422.04, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:46:31Z", "updated_at": "2026-12-01T10:28:31Z"}
+{"order_id": "O003164", "customer_id": "C0094", "amount": "192.80", "currency": "EUR", "status": "completed", "created_at": "2026-11-30T19:41:35-08:00", "updated_at": "2026-12-01T04:13:35Z"}
+{"order_id": "O003246", "customer_id": "C0201", "amount": 305.48, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T02:25:40+02:00", "updated_at": "2026-12-01T00:42:40Z"}
+{"order_id": "O003304", "customer_id": "C0063", "amount": 189.68, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 14:20:22", "updated_at": "2026-12-01T14:32:22Z"}
+{"order_id": "O003254", "customer_id": "C0006", "amount": 19039, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T05:53:00Z", "updated_at": "2026-12-01T06:29:00Z"}
+{"order_id": "O003124", "customer_id": "C0124", "amount": 58721, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T13:36:58Z", "updated_at": "2026-12-01T14:11:58Z"}
+{"order_id": "O003353", "customer_id": "C0132", "amount": 197.85, "currency": "eur", "status": "completed", "created_at": "2026-12-01T05:30:03Z", "updated_at": "2026-12-01T06:56:03Z"}
+{"order_id": "O001732", "customer_id": "C0071", "amount": 374.85, "currency": "EUR", "status": "cancelled", "created_at": 1796030488000, "updated_at": "2026-11-30T09:28:28Z"}
+{"order_id": "O003310", "customer_id": "C0079", "amount": "101.38", "currency": "USD", "status": "completed", "created_at": "2026-12-01T01:43:02-08:00", "updated_at": "2026-12-01T10:21:02Z"}
+{"order_id": "O003177", "customer_id": "C0135", "amount": 209.36, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T14:46:29Z", "updated_at": "2026-12-01T15:36:29Z"}
+{"order_id": "O003390", "customer_id": "C0174", "amount": 289.92, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T19:04:28Z", "updated_at": "2026-12-01T20:03:28Z"}
+{"order_id": "O003362", "customer_id": "C0014", "amount": 388.97, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T08:25:59Z", "updated_at": "2026-12-01T08:34:59Z"}
+{"order_id": "O003347", "customer_id": "C0106", "amount": 102.0, "currency": "USD", "status": "completed", "created_at": "2026-12-01T01:10:16Z", "updated_at": "2026-12-01T02:02:16Z"}
+{"order_id": "O002716", "customer_id": "C0122", "amount": 169.36, "currency": "USD", "status": "refunded", "created_at": "2026-11-23T10:20:06Z", "updated_at": "2026-12-01T20:58:24Z"}
+{"order_id": "O003319", "customer_id": "C0172", "amount": "1911.65", "currency": "USD", "status": "completed", "created_at": "2026-12-01T07:13:09Z", "updated_at": "2026-12-01T08:43:09Z"}
+{"order_id": "O001096", "customer_id": "C0096", "amount": "53,283.00", "currency": "JPY", "status": "refunded", "created_at": "2026-11-27T14:15:08Z", "updated_at": "2026-12-01T19:56:08Z"}
+{"order_id": "O003186", "customer_id": "C0107", "amount": 60177, "currency": "JPY", "status": "completed", "created_at": 1796128177000, "updated_at": "2026-12-01T13:30:37Z"}
+{"order_id": "O003415", "customer_id": "C0176", "amount": "37.07", "currency": "EUR", "status": "completed", "created_at": "2026-11-29T17:25:43+02:00", "updated_at": "2026-12-01T11:36:34Z"}
+{"order_id": "O001131", "customer_id": "C0126", "amount": "127.29", "currency": "USD", "status": "completed", "created_at": "2026-11-29T13:12:02+02:00", "updated_at": "2026-11-29T12:42:02Z"}
+{"order_id": "O003041", "customer_id": "C0110", "amount": 123.15, "currency": "GBP", "status": "cancelled", "created_at": "2026-11-30T17:53:10-08:00", "updated_at": "2026-12-01T02:21:10Z"}
+{"order_id": "O003194", "customer_id": "C0036", "amount": "421.08", "currency": "usd", "status": "completed", "created_at": "2026-12-01 03:35:39", "updated_at": "2026-12-01T05:02:39Z"}
+{"order_id": "O003119", "customer_id": "C0127", "amount": "1525.71", "currency": "eur", "status": "completed", "created_at": "2026-12-01T14:26:29Z", "updated_at": "2026-12-01T15:30:29Z"}
+{"order_id": "O003092", "customer_id": "C0205", "amount": 297.8, "currency": "USD", "status": "completed", "created_at": "2026-12-01T23:52:31Z", "updated_at": "2026-12-02T00:39:31Z"}
+{"order_id": "O001673", "customer_id": "C0159", "amount": 372.14, "currency": "GBP", "status": "completed", "created_at": "2026-11-08T12:55:09Z", "updated_at": "2026-11-08T14:11:09Z"}
+{"order_id": "O001233", "customer_id": "C0137", "amount": 20.08, "currency": "GBP", "status": "pending", "created_at": "2026-11-11 22:12:28", "updated_at": "2026-11-11T23:37:28Z"}
+{"order_id": "O003351", "customer_id": "C0073", "amount": "410.04", "currency": "USD", "status": "completed", "created_at": "2026-12-01T22:07:15Z", "updated_at": "2026-12-01T22:48:15Z"}
+{"order_id": "O003233", "customer_id": "C0094", "amount": 393.67, "currency": "USD", "status": "completed", "created_at": "2026-12-01T02:23:29-08:00", "updated_at": "2026-12-01T10:35:29Z"}
+{"order_id": "O003038", "customer_id": "C0009", "amount": 406.38, "currency": "ILS", "status": "refunded", "created_at": "2026-12-01 11:25:13", "updated_at": "2026-12-01T12:17:13Z"}
+{"order_id": "O003366", "customer_id": "C0175", "amount": 162.85, "currency": "USD", "status": "completed", "created_at": "2026-11-30T22:20:51-08:00", "updated_at": "2026-12-01T06:51:51Z"}
+{"order_id": "O003407", "customer_id": "C0163", "amount": "447.05", "currency": "USD", "status": "cancelled", "created_at": "2026-11-30T15:40:26Z", "updated_at": "2026-12-01T21:02:37Z"}
+{"order_id": "O003136", "customer_id": "C0137", "amount": 1526.87, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T16:48:03+09:00", "updated_at": "2026-12-01T08:49:03Z"}
+{"order_id": "O003341", "customer_id": "C0019", "amount": "299.85", "currency": "USD", "status": "completed", "created_at": "2026-12-01T04:10:23Z", "updated_at": "2026-12-01T04:37:23Z"}
+{"order_id": "O003147", "customer_id": "C0056", "amount": 1833.94, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T07:21:46Z", "updated_at": "2026-12-01T07:22:46Z"}
+{"order_id": "O003209", "customer_id": "C0037", "amount": 256.02, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 14:04:43", "updated_at": "2026-12-01T15:00:43Z"}
+{"order_id": "O000078", "customer_id": "C0048", "amount": 59.66, "currency": "usd", "status": "pending", "created_at": "2026-11-13T08:04:59-05:00", "updated_at": "2026-11-13T14:19:59Z"}
+{"order_id": "O003333", "customer_id": "C0002", "amount": 2365.18, "currency": "eur", "status": "completed", "created_at": "2026-12-01 17:45:18", "updated_at": "2026-12-01T18:34:18Z"}
+{"order_id": "O003343", "customer_id": "C0090", "amount": "150.31", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:41:29+09:00", "updated_at": "2026-12-01T01:55:29Z"}
+{"order_id": "O003364", "customer_id": "C0036", "amount": 432.63, "currency": "EUR", "status": "completed", "created_at": 1796085561000, "updated_at": "2026-12-01T00:49:21Z"}
+{"order_id": "O003050", "customer_id": "C0205", "amount": 1015.15, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T06:02:51Z", "updated_at": "2026-12-01T07:13:51Z"}
+{"order_id": "O003012", "customer_id": "C0147", "amount": "376.31", "currency": "GBP", "status": "pending", "created_at": "2026-12-01T23:33:28Z", "updated_at": "2026-12-02T00:23:28Z"}
+{"order_id": "O003145", "customer_id": "C0126", "amount": 370.1, "currency": "EUR", "status": "completed", "created_at": 1796086699000, "updated_at": "2026-12-01T01:02:19Z"}
+{"order_id": "O003245", "customer_id": "C0032", "amount": "230.32", "currency": "USD", "status": "cancelled", "created_at": "2026-12-01T19:56:07Z", "updated_at": "2026-12-01T21:08:07Z"}
+{"order_id": "O003024", "customer_id": "C0179", "amount": 365.28, "currency": "USD", "status": "completed", "created_at": "2026-12-01T12:20:23Z", "updated_at": "2026-12-01T13:46:23Z"}
+{"order_id": "O003163", "customer_id": "C0173", "amount": 372.58, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T14:14:46Z", "updated_at": "2026-12-01T14:53:46Z"}
+{"order_id": "O003078", "customer_id": "C0054", "amount": "78.99", "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:41:58Z", "updated_at": "2026-12-01T04:07:58Z"}
+{"order_id": "O003006", "customer_id": "C0120", "amount": 391.48, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T07:29:59-08:00", "updated_at": "2026-12-01T15:44:59Z"}
+{"order_id": "O003257", "customer_id": "C0143", "amount": 279.54, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T11:53:31Z", "updated_at": "2026-12-01T12:34:31Z"}
+{"order_id": "O003017", "customer_id": "C0204", "amount": "459.56", "currency": "USD", "status": "completed", "created_at": "2026-12-01T19:38:00Z", "updated_at": "2026-12-01T20:25:00Z"}
+{"order_id": "O003323", "customer_id": "C0049", "amount": "341.43", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:37:03Z", "updated_at": "2026-12-01T12:02:03Z"}
+{"order_id": "O003272", "customer_id": "C0177", "amount": 341.98, "currency": "USD", "status": "completed", "created_at": "2026-12-01 14:43:38", "updated_at": "2026-12-01T14:56:38Z"}
+{"order_id": "O003199", "customer_id": "C0022", "amount": 1217.29, "currency": "ils", "status": "completed", "created_at": "2026-12-01 00:07:11", "updated_at": "2026-12-01T00:39:11Z"}
+{"order_id": "O002017", "customer_id": "C0044", "amount": 426.97, "currency": "EUR", "status": "refunded", "created_at": "2026-11-19T07:55:23Z", "updated_at": "2026-12-01T17:23:35Z"}
+{"order_id": "O003158", "customer_id": "C0007", "amount": 1487.37, "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:59:43Z", "updated_at": "2026-12-01T04:11:43Z"}
+{"order_id": "O000654", "customer_id": "C0123", "amount": 1392.05, "currency": "ILS", "status": "refunded", "created_at": "2026-11-10T14:23:05-05:00", "updated_at": "2026-12-01T20:21:27Z"}
+{"order_id": "O003210", "customer_id": "C0083", "amount": 6.83, "currency": "USD", "status": "completed", "created_at": "2026-12-01T06:08:47Z", "updated_at": "2026-12-01T06:19:47Z"}
+{"order_id": "O002120", "customer_id": "C0059", "amount": 132.96, "currency": "EUR", "status": "refunded", "created_at": "2026-11-15T11:22:30+02:00", "updated_at": "2026-12-01T23:38:54Z"}
+{"order_id": "O003331", "customer_id": "C0136", "amount": "92.99", "currency": "GBP", "status": "completed", "created_at": "2026-12-01T12:48:15Z", "updated_at": "2026-12-01T13:09:15Z"}
+{"order_id": "O003307", "customer_id": "C0019", "amount": 107.66, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T12:35:41Z", "updated_at": "2026-12-01T13:39:41Z"}
+{"order_id": "O000436", "customer_id": "C0181", "amount": 355.69, "currency": "GBP", "status": "refunded", "created_at": "2026-11-03T06:34:42+02:00", "updated_at": "2026-12-01T04:29:26Z"}
+{"order_id": "O003157", "customer_id": "C0129", "amount": 177.03, "currency": "USD", "status": "completed", "created_at": "2026-12-01T00:46:29Z", "updated_at": "2026-12-01T01:09:29Z"}
+{"order_id": "O003144", "customer_id": "C0096", "amount": 383.11, "currency": "usd", "status": "completed", "created_at": "2026-12-01T14:54:34-08:00", "updated_at": "2026-12-01T23:42:34Z"}
+{"order_id": "O003271", "customer_id": "C0010", "amount": "403.32", "currency": "usd", "status": "completed", "created_at": "2026-12-01T15:10:30Z", "updated_at": "2026-12-01T15:20:30Z"}
+{"order_id": "O003228", "customer_id": "C0160", "amount": 449.71, "currency": "USD", "status": "completed", "created_at": "2026-12-01T21:20:15Z", "updated_at": "2026-12-01T21:30:15Z"}
+{"order_id": "O000868", "customer_id": "C0107", "amount": 270.62, "currency": "USD", "status": "completed", "created_at": "2026-11-22T15:38:06-05:00", "updated_at": "2026-11-22T21:47:06Z"}
+{"order_id": "O003412", "customer_id": "C0147", "amount": 177.56, "currency": "USD", "status": "completed", "created_at": "2026-11-30T08:26:17Z", "updated_at": "2026-12-01T04:33:00Z"}
+{"order_id": "O003297", "customer_id": "C0084", "amount": "439.50", "currency": "USD", "status": "cancelled", "created_at": "2026-12-01T02:31:08Z", "updated_at": "2026-12-01T03:00:08Z"}
+{"order_id": "O003165", "customer_id": "C0152", "amount": "52.98", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T12:02:05Z", "updated_at": "2026-12-01T12:58:05Z"}
+{"order_id": "O003156", "customer_id": "C0103", "amount": "296.85", "currency": "GBP", "status": "completed", "created_at": 1796134857000, "updated_at": "2026-12-01T14:47:57Z"}
+{"order_id": "O003262", "customer_id": "C0083", "amount": "632.13", "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:49:06Z", "updated_at": "2026-12-01T10:42:06Z"}
+{"order_id": "O003225", "customer_id": "C0144", "amount": 185.63, "currency": "usd", "status": "completed", "created_at": "2026-12-01 10:48:40", "updated_at": "2026-12-01T11:33:40Z"}
+{"order_id": "O003349", "customer_id": "C0203", "amount": "968.84", "currency": "usd", "status": "completed", "created_at": "2026-12-01T18:12:32Z", "updated_at": "2026-12-01T18:23:32Z"}
+{"order_id": "O003247", "customer_id": "C0191", "amount": 293.58, "currency": "USD", "status": "refunded", "created_at": "2026-12-01T00:57:24-05:00", "updated_at": "2026-12-01T06:18:24Z"}
+{"order_id": "O003365", "customer_id": "C0058", "amount": 406.93, "currency": "USD", "status": "completed", "created_at": "2026-12-01 02:31:30", "updated_at": "2026-12-01T03:42:30Z"}
+{"order_id": "O003018", "customer_id": "C0084", "amount": 92.94, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T18:11:36Z", "updated_at": "2026-12-01T18:21:36Z"}
+{"order_id": "O003122", "customer_id": "C0138", "amount": 41305, "currency": "JPY", "status": "completed", "created_at": 1796134635000, "updated_at": "2026-12-01T14:20:15Z"}
+{"order_id": "O003116", "customer_id": "C0126", "amount": 240.14, "currency": " USD ", "status": "cancelled", "created_at": "2026-12-01T19:13:48Z", "updated_at": "2026-12-01T19:25:48Z"}
+{"order_id": "O003190", "customer_id": "C0206", "amount": 2543, "currency": "JPY", "status": "pending", "created_at": "2026-12-01T00:08:43Z", "updated_at": "2026-12-01T00:59:43Z"}
+{"order_id": "O000764", "customer_id": "C0150", "amount": 187.96, "currency": " USD ", "status": "refunded", "created_at": "2026-11-24T23:04:26Z", "updated_at": "2026-11-29T21:27:23Z"}
+{"order_id": "O002456", "customer_id": "C0182", "amount": 287.6, "currency": "USD", "status": "completed", "created_at": "2026-11-13T10:09:17Z", "updated_at": "2026-11-13T11:22:17Z"}
+{"order_id": "O003081", "customer_id": "C0145", "amount": 116.18, "currency": "EUR", "status": "completed", "created_at": 1796166441000, "updated_at": "2026-12-02T00:26:21Z"}
+{"order_id": "O003028", "customer_id": "C0031", "amount": 1876.45, "currency": "GBP", "status": "completed", "created_at": 1796101570000, "updated_at": "2026-12-01T06:03:10Z"}
+{"order_id": "O003329", "customer_id": "C0161", "amount": "1,851.07", "currency": "USD", "status": "completed", "created_at": "2026-12-01T12:25:12-08:00", "updated_at": "2026-12-01T21:32:12Z"}
+{"order_id": "O003033", "customer_id": "C0093", "amount": 383.72, "currency": "EUR", "status": "cancelled", "created_at": 1796141663000, "updated_at": "2026-12-01T17:30:23Z"}
+{"order_id": "O003206", "customer_id": "C0136", "amount": 329.27, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T17:29:30Z", "updated_at": "2026-12-01T18:14:30Z"}
+{"order_id": "O003015", "customer_id": "C0197", "amount": 269.04, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:43:30Z", "updated_at": "2026-12-01T10:14:30Z"}
+{"order_id": "O003289", "customer_id": "C0143", "amount": 21.59, "currency": "eur", "status": "completed", "created_at": "2026-12-01T09:18:37+02:00", "updated_at": "2026-12-01T08:10:37Z"}
+{"order_id": "O003352", "customer_id": "C0014", "amount": 377.42, "currency": "GBP", "status": "completed", "created_at": 1796139167000, "updated_at": "2026-12-01T16:20:47Z"}
+{"order_id": "O003121", "customer_id": "C0042", "amount": "413.25", "currency": "EUR", "status": "pending", "created_at": "2026-12-01T07:13:57Z", "updated_at": "2026-12-01T07:14:57Z"}
+{"order_id": "O002310", "customer_id": "C0007", "amount": 361.01, "currency": "usd", "status": "completed", "created_at": "2026-11-17T15:59:59Z", "updated_at": "2026-11-17T17:27:59Z"}
+{"order_id": "O003138", "customer_id": "C0153", "amount": 364.1, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T11:05:35Z", "updated_at": "2026-12-01T11:41:35Z"}
+{"order_id": "O000288", "customer_id": "C0129", "amount": "1,018.49", "currency": "USD", "status": "completed", "created_at": "2026-11-02T03:17:22Z", "updated_at": "2026-11-02T04:16:22Z"}
+{"order_id": "O000871", "customer_id": "C0112", "amount": 89.89, "currency": "EUR", "status": "refunded", "created_at": "2026-11-27T14:56:26Z", "updated_at": "2026-12-01T18:40:20Z"}
+{"order_id": "O003010", "customer_id": "C0152", "amount": 195.94, "currency": "USD", "status": "completed", "created_at": "2026-12-01 06:06:16", "updated_at": "2026-12-01T07:04:16Z"}
+{"order_id": "O003400", "customer_id": "C0024", "amount": 763.89, "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:53:34Z", "updated_at": "2026-12-01T12:23:34Z"}
+{"order_id": "O003176", "customer_id": "C0091", "amount": 7.89, "currency": "USD", "status": "completed", "created_at": "2026-12-01T06:30:09Z", "updated_at": "2026-12-01T07:52:09Z"}
+{"order_id": "O003146", "customer_id": "C0114", "amount": "46.79", "currency": "USD", "status": "completed", "created_at": "2026-11-30T23:35:22-05:00", "updated_at": "2026-12-01T04:37:22Z"}
+{"order_id": "O003367", "customer_id": "C0197", "amount": 247.02, "currency": "gbp", "status": "completed", "created_at": "2026-12-01 04:00:27", "updated_at": "2026-12-01T04:52:27Z"}
+{"order_id": "O003171", "customer_id": "C0185", "amount": "354.38", "currency": "USD", "status": "completed", "created_at": "2026-12-01T06:01:06Z", "updated_at": "2026-12-01T06:21:06Z"}
+{"order_id": "O003408", "customer_id": "C0184", "amount": 1263.5, "currency": "ILS", "status": "cancelled", "created_at": 1795998522000, "updated_at": "2026-12-01T02:58:36Z"}
+{"order_id": "O003129", "customer_id": "C0059", "amount": 460.92, "currency": "EUR", "status": "completed", "created_at": 1796084416000, "updated_at": "2026-12-01T00:28:16Z"}
+{"order_id": "O003226", "customer_id": "C0094", "amount": "534.09", "currency": "ILS", "status": "completed", "created_at": "2026-12-01 11:53:35", "updated_at": "2026-12-01T12:48:35Z"}
+{"order_id": "O003340", "customer_id": "C0061", "amount": 51.59, "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01T12:05:37Z", "updated_at": "2026-12-01T12:36:37Z"}
+{"order_id": "O003287", "customer_id": "C0066", "amount": 196.64, "currency": "GBP", "status": "cancelled", "created_at": 1796149742000, "updated_at": "2026-12-01T19:09:02Z"}
+{"order_id": "O003039", "customer_id": "C0188", "amount": "323.81", "currency": "USD", "status": "completed", "created_at": "2026-12-01T12:33:34Z", "updated_at": "2026-12-01T12:35:34Z"}
+{"order_id": "O003148", "customer_id": "C0025", "amount": 158.42, "currency": " ILS ", "status": "completed", "created_at": 1796092950000, "updated_at": "2026-12-01T03:15:30Z"}
+{"order_id": "O000004", "customer_id": "C0163", "amount": 158.52, "currency": "GBP", "status": "completed", "created_at": "2026-11-01T21:33:51Z", "updated_at": "2026-12-01T20:39:17Z"}
+{"order_id": "O003035", "customer_id": "C0001", "amount": 264.42, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T11:01:32+02:00", "updated_at": "2026-12-01T10:28:32Z"}
+{"order_id": "O000096", "customer_id": "C0040", "amount": 65.0, "currency": "GBP", "status": "completed", "created_at": "2026-11-01T21:40:19Z", "updated_at": "2026-12-01T19:20:33Z"}
+{"order_id": "O003112", "customer_id": "C0009", "amount": "311.38", "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01T09:16:25Z", "updated_at": "2026-12-01T10:15:25Z"}
+{"order_id": "O003308", "customer_id": "C0089", "amount": 1567.15, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T23:03:23+09:00", "updated_at": "2026-12-01T14:07:23Z"}
+{"order_id": "O003155", "customer_id": "C0058", "amount": 641.24, "currency": "ILS", "status": "cancelled", "created_at": "2026-12-01T07:32:57Z", "updated_at": "2026-12-01T07:56:57Z"}
+{"order_id": "O003275", "customer_id": "C0199", "amount": "127.53", "currency": " GBP ", "status": "completed", "created_at": "2026-12-01T17:03:57Z", "updated_at": "2026-12-01T17:24:57Z"}
+{"order_id": "O003269", "customer_id": "C0119", "amount": 51135, "currency": " JPY ", "status": "completed", "created_at": "2026-12-01T12:35:33Z", "updated_at": "2026-12-01T13:05:33Z"}
+{"order_id": "O003191", "customer_id": "C0019", "amount": "206.61", "currency": "USD", "status": "completed", "created_at": "2026-12-01T18:05:11Z", "updated_at": "2026-12-01T19:14:11Z"}
+{"order_id": "O003051", "customer_id": "C0121", "amount": "1650.61", "currency": "ILS", "status": "completed", "created_at": "2026-12-01T06:53:39-05:00", "updated_at": "2026-12-01T12:56:39Z"}
+{"order_id": "O001000", "customer_id": "C0068", "amount": 12025, "currency": "JPY", "status": "refunded", "created_at": "2026-11-01T16:18:17-05:00", "updated_at": "2026-12-01T09:35:57Z"}
+{"order_id": "O003208", "customer_id": "C0090", "amount": 20.39, "currency": "USD", "status": "completed", "created_at": "2026-12-01T15:25:41Z", "updated_at": "2026-12-01T16:51:41Z"}
+{"order_id": "O003103", "customer_id": "C0077", "amount": 444.7, "currency": "USD", "status": "completed", "created_at": 1796139069000, "updated_at": "2026-12-01T16:13:09Z"}
+{"order_id": "O003277", "customer_id": "C0106", "amount": "170.52", "currency": "USD", "status": "completed", "created_at": "2026-12-01 23:56:25", "updated_at": "2026-12-02T00:05:25Z"}
+{"order_id": "O003256", "customer_id": "C0012", "amount": 234.36, "currency": "USD", "status": "completed", "created_at": "2026-12-01T15:21:42Z", "updated_at": "2026-12-01T16:20:42Z"}
+{"order_id": "O003398", "customer_id": "C0157", "amount": 82.29, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T10:07:52Z", "updated_at": "2026-12-01T10:37:52Z"}
+{"order_id": "O001058", "customer_id": "C0084", "amount": 253.08, "currency": "USD", "status": "completed", "created_at": "2026-11-20T23:15:59+09:00", "updated_at": "2026-11-20T14:33:59Z"}
+{"order_id": "O003405", "customer_id": "C0083", "amount": 499.87, "currency": "USD", "status": "completed", "created_at": "2026-11-30 05:58:37", "updated_at": "2026-12-01T17:32:30Z"}
+{"order_id": "O001698", "customer_id": "C0032", "amount": "191.47", "currency": "USD", "status": "refunded", "created_at": "2026-11-12T09:58:07Z", "updated_at": "2026-12-01T23:44:36Z"}
+{"order_id": "O003250", "customer_id": "C0193", "amount": 1821.48, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T02:30:44Z", "updated_at": "2026-12-01T03:46:44Z"}
+{"order_id": "O003293", "customer_id": "C0191", "amount": "692.68", "currency": "ILS", "status": "refunded", "created_at": "2026-11-30T16:44:03-08:00", "updated_at": "2026-12-01T01:25:03Z"}
+{"order_id": "O003290", "customer_id": "C0114", "amount": 431.17, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T07:20:43Z", "updated_at": "2026-12-01T07:25:43Z"}
+{"order_id": "O003303", "customer_id": "C0202", "amount": 82.47, "currency": "USD", "status": "completed", "created_at": "2026-12-01T07:13:18-08:00", "updated_at": "2026-12-01T16:21:18Z"}
+{"order_id": "O003102", "customer_id": "C0030", "amount": "113.47", "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01T06:52:09Z", "updated_at": "2026-12-01T08:07:09Z"}
+{"order_id": "O001444", "customer_id": "C0116", "amount": 462.43, "currency": "EUR", "status": "refunded", "created_at": 1795744836000, "updated_at": "2026-12-01T06:27:46Z"}
+{"order_id": "O003183", "customer_id": "C0176", "amount": "58.11", "currency": "usd", "status": "completed", "created_at": "2026-12-01T22:01:10Z", "updated_at": "2026-12-01T22:16:10Z"}
+{"order_id": "O003220", "customer_id": "C0058", "amount": 462.45, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T21:19:36Z", "updated_at": "2026-12-01T21:59:36Z"}
+{"order_id": "O003101", "customer_id": "C0192", "amount": 74353, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T11:27:49Z", "updated_at": "2026-12-01T11:48:49Z"}
+{"order_id": "O003086", "customer_id": "C0078", "amount": "267.53", "currency": "usd", "status": "completed", "created_at": "2026-12-01T19:41:33+02:00", "updated_at": "2026-12-01T17:56:33Z"}
+{"order_id": "O003368", "customer_id": "C0036", "amount": "214.24", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T13:43:54Z", "updated_at": "2026-12-01T14:58:54Z"}
+{"order_id": "O003305", "customer_id": "C0098", "amount": "821.40", "currency": "USD", "status": "completed", "created_at": "2026-12-01T04:54:04Z", "updated_at": "2026-12-01T05:53:04Z"}
+{"order_id": "O003410", "customer_id": "C0023", "amount": 23.96, "currency": " EUR ", "status": "cancelled", "created_at": "2026-11-29T23:39:14Z", "updated_at": "2026-12-01T11:41:05Z"}
+{"order_id": "O003342", "customer_id": "C0177", "amount": 130.71, "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:58:49Z", "updated_at": "2026-12-01T04:43:49Z"}
+{"order_id": "O003195", "customer_id": "C0114", "amount": 84.99, "currency": " USD ", "status": "cancelled", "created_at": "2026-12-01T22:38:31Z", "updated_at": "2026-12-01T23:52:31Z"}
+{"order_id": "O003300", "customer_id": "C0077", "amount": "119,397.00", "currency": "JPY", "status": "pending", "created_at": "2026-12-01T23:32:34+02:00", "updated_at": "2026-12-01T22:06:34Z"}
+{"order_id": "O003075", "customer_id": "C0143", "amount": 23.59, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T10:18:27Z", "updated_at": "2026-12-01T11:32:27Z"}
+{"order_id": "O003115", "customer_id": "C0146", "amount": "860.22", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T09:22:45-05:00", "updated_at": "2026-12-01T14:43:45Z"}
+{"order_id": "O003309", "customer_id": "C0078", "amount": 1788.99, "currency": "ILS", "status": "refunded", "created_at": "2026-12-01T06:31:50Z", "updated_at": "2026-12-01T07:20:50Z"}
+{"order_id": "O002756", "customer_id": "C0147", "amount": 235.41, "currency": "GBP", "status": "completed", "created_at": "2026-11-02T10:43:23Z", "updated_at": "2026-12-01T22:51:17Z"}
+{"order_id": "O003316", "customer_id": "C0192", "amount": 203.79, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T09:32:41Z", "updated_at": "2026-12-01T09:43:41Z"}
+{"order_id": "O003219", "customer_id": "C0156", "amount": 438.63, "currency": "USD", "status": "completed", "created_at": "2026-12-01T08:01:16Z", "updated_at": "2026-12-01T08:23:16Z"}
+{"order_id": "O003386", "customer_id": "C0025", "amount": "428,797.00", "currency": "JPY", "status": "completed", "created_at": "2026-12-01 15:00:35", "updated_at": "2026-12-01T15:38:35Z"}
+{"order_id": "O000349", "customer_id": "C0001", "amount": 152.28, "currency": "gbp", "status": "completed", "created_at": "2026-11-11T17:28:51Z", "updated_at": "2026-11-11T18:43:51Z"}
+{"order_id": "O003238", "customer_id": "C0145", "amount": 300.38, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 01:13:48", "updated_at": "2026-12-01T02:09:48Z"}
+{"order_id": "O003152", "customer_id": "C0188", "amount": 63.84, "currency": "USD", "status": "refunded", "created_at": "2026-12-01 23:23:03", "updated_at": "2026-12-01T23:30:03Z"}
+{"order_id": "O003096", "customer_id": "C0134", "amount": "75.68", "currency": "USD", "status": "completed", "created_at": 1796132427000, "updated_at": "2026-12-01T14:12:27Z"}
+{"order_id": "O003066", "customer_id": "C0178", "amount": 213.54, "currency": "USD", "status": "pending", "created_at": "2026-12-01T13:26:32Z", "updated_at": "2026-12-01T14:37:32Z"}
+{"order_id": "O003313", "customer_id": "C0184", "amount": 38.96, "currency": "eur", "status": "completed", "created_at": "2026-12-01T12:02:36Z", "updated_at": "2026-12-01T12:57:36Z"}
+{"order_id": "O003111", "customer_id": "C0157", "amount": "184.35", "currency": "eur", "status": "cancelled", "created_at": "2026-12-01T01:11:51Z", "updated_at": "2026-12-01T01:11:51Z"}
+{"order_id": "O003031", "customer_id": "C0112", "amount": 105.85, "currency": "GBP", "status": "refunded", "created_at": "2026-12-01T09:16:36Z", "updated_at": "2026-12-01T09:24:36Z"}
+{"order_id": "O001120", "customer_id": "C0126", "amount": 239.78, "currency": "USD", "status": "refunded", "created_at": "2026-11-16T00:16:11+09:00", "updated_at": "2026-12-01T01:05:12Z"}
+{"order_id": "O003388", "customer_id": "C0201", "amount": 997.34, "currency": "ILS", "status": "completed", "created_at": "2026-12-02T02:04:47+09:00", "updated_at": "2026-12-01T17:22:47Z"}
+{"order_id": "O003214", "customer_id": "C0104", "amount": 274.15, "currency": "EUR", "status": "refunded", "created_at": "2026-12-01T17:08:16Z", "updated_at": "2026-12-01T18:04:16Z"}
+{"order_id": "O002005", "customer_id": "C0006", "amount": 319.37, "currency": "USD", "status": "completed", "created_at": "2026-11-05T14:06:42Z", "updated_at": "2026-11-05T14:12:42Z"}
+{"order_id": "O003251", "customer_id": "C0004", "amount": 6.06, "currency": "EUR", "status": "pending", "created_at": 1796124500000, "updated_at": "2026-12-01T12:32:20Z"}
+{"order_id": "O003239", "customer_id": "C0072", "amount": 482.18, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T05:00:38Z", "updated_at": "2026-12-01T05:57:38Z"}
+{"order_id": "O002693", "customer_id": "C0054", "amount": "1,801.56", "currency": "ils", "status": "completed", "created_at": "2026-11-21T05:33:30Z", "updated_at": "2026-11-21T06:35:30Z"}
+{"order_id": "O003187", "customer_id": "C0103", "amount": 444.61, "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:51:22Z", "updated_at": "2026-12-01T11:53:22Z"}
+{"order_id": "O003296", "customer_id": "C0096", "amount": 207.63, "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:27:08Z", "updated_at": "2026-12-01T12:00:08Z"}
+{"order_id": "O002083", "customer_id": "C0189", "amount": "496.72", "currency": "ILS", "status": "completed", "created_at": "2026-11-28T18:48:48Z", "updated_at": "2026-11-28T19:23:48Z"}
+{"order_id": "O003205", "customer_id": "C0128", "amount": 2561.5, "currency": "USD", "status": "completed", "created_at": 1796114175000, "updated_at": "2026-12-01T08:54:15Z"}
+{"order_id": "O003244", "customer_id": "C0202", "amount": 286.29, "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:35:58Z", "updated_at": "2026-12-01T18:00:58Z"}
+{"order_id": "O003048", "customer_id": "C0159", "amount": 447.48, "currency": "USD", "status": "completed", "created_at": "2026-12-01T17:21:18+02:00", "updated_at": "2026-12-01T15:55:18Z"}
+{"order_id": "O000928", "customer_id": "C0028", "amount": "238.82", "currency": "USD", "status": "refunded", "created_at": "2026-11-25T18:48:19Z", "updated_at": "2026-12-01T14:02:50Z"}
+{"order_id": "O003008", "customer_id": "C0209", "amount": "309.03", "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:45:35Z", "updated_at": "2026-12-01T17:47:35Z"}
+{"order_id": "O003154", "customer_id": "C0086", "amount": "194.13", "currency": "USD", "status": "completed", "created_at": 1796139913000, "updated_at": "2026-12-01T16:44:13Z"}
+{"order_id": "O002294", "customer_id": "C0090", "amount": 2720.98, "currency": "eur", "status": "refunded", "created_at": "2026-11-02T11:53:36Z", "updated_at": "2026-12-01T02:06:42Z"}
+{"order_id": "O001876", "customer_id": "C0025", "amount": 14296, "currency": "JPY", "status": "refunded", "created_at": "2026-11-06T01:33:58Z", "updated_at": "2026-12-01T17:56:50Z"}
+{"order_id": "O003384", "customer_id": "C0165", "amount": 362.53, "currency": "USD", "status": "completed", "created_at": "2026-11-30T22:50:41-08:00", "updated_at": "2026-12-01T06:50:41Z"}
+{"order_id": "O003189", "customer_id": "C0128", "amount": "630.82", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:22:51Z", "updated_at": "2026-12-01T11:04:51Z"}
+{"order_id": "O003377", "customer_id": "C0095", "amount": "414.78", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:05:47-08:00", "updated_at": "2026-12-01T19:21:47Z"}
+{"order_id": "O003059", "customer_id": "C0048", "amount": 194.76, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T03:25:26Z", "updated_at": "2026-12-01T03:53:26Z"}
+{"order_id": "O003235", "customer_id": "C0165", "amount": 471.92, "currency": "usd", "status": "completed", "created_at": "2026-12-01T06:15:25Z", "updated_at": "2026-12-01T07:15:25Z"}
+{"order_id": "O000294", "customer_id": "C0042", "amount": 817.82, "currency": "ILS", "status": "completed", "created_at": "2026-11-16T01:13:15Z", "updated_at": "2026-11-16T01:28:15Z"}
+{"order_id": "O003217", "customer_id": "C0140", "amount": 228.43, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T23:16:39Z", "updated_at": "2026-12-01T23:34:39Z"}
+{"order_id": "O003074", "customer_id": "C0020", "amount": "582.01", "currency": "USD", "status": "completed", "created_at": "2026-12-01T19:22:16Z", "updated_at": "2026-12-01T20:33:16Z"}
+{"order_id": "O003007", "customer_id": "C0176", "amount": "196.84", "currency": "USD", "status": "cancelled", "created_at": "2026-12-01 03:22:58", "updated_at": "2026-12-01T04:28:58Z"}
+{"order_id": "O003200", "customer_id": "C0141", "amount": 22.76, "currency": "usd", "status": "pending", "created_at": "2026-12-01T11:33:04+02:00", "updated_at": "2026-12-01T09:46:04Z"}
+{"order_id": "O001645", "customer_id": "C0109", "amount": 66020, "currency": " JPY ", "status": "refunded", "created_at": 1795532823000, "updated_at": "2026-12-01T12:57:05Z"}
+{"order_id": "O003082", "customer_id": "C0036", "amount": 126.23, "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01T04:22:07+02:00", "updated_at": "2026-12-01T02:38:07Z"}
+{"order_id": "O003267", "customer_id": "C0089", "amount": 215.06, "currency": "USD", "status": "completed", "created_at": "2026-12-01T23:44:39Z", "updated_at": "2026-12-01T23:54:39Z"}
+{"order_id": "O001780", "customer_id": "C0046", "amount": 6500, "currency": " JPY ", "status": "refunded", "created_at": "2026-11-28T11:23:00Z", "updated_at": "2026-12-01T04:01:24Z"}
+{"order_id": "O003229", "customer_id": "C0156", "amount": 351.59, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T10:02:13+02:00", "updated_at": "2026-12-01T09:16:13Z"}
+{"order_id": "O003071", "customer_id": "C0150", "amount": 480.4, "currency": "USD", "status": "completed", "created_at": "2026-12-01T01:17:41Z", "updated_at": "2026-12-01T02:23:41Z"}
+{"order_id": "O003169", "customer_id": "C0122", "amount": 329.55, "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:58:08Z", "updated_at": "2026-12-01T11:32:08Z"}
+{"order_id": "O003011", "customer_id": "C0044", "amount": 72.7, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T19:31:01Z", "updated_at": "2026-12-01T20:09:01Z"}
+{"order_id": "O003046", "customer_id": "C0061", "amount": "306.18", "currency": "EUR", "status": "completed", "created_at": 1796157453000, "updated_at": "2026-12-01T21:49:33Z"}
+{"order_id": "O003234", "customer_id": "C0145", "amount": 42.93, "currency": "usd", "status": "completed", "created_at": "2026-12-01 14:11:55", "updated_at": "2026-12-01T15:37:55Z"}
+{"order_id": "O003369", "customer_id": "C0071", "amount": "46.25", "currency": "EUR", "status": "completed", "created_at": 1796152654000, "updated_at": "2026-12-01T19:39:34Z"}
+{"order_id": "O003373", "customer_id": "C0127", "amount": "263.76", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T16:18:17Z", "updated_at": "2026-12-01T17:18:17Z"}
+{"order_id": "O003009", "customer_id": "C0131", "amount": 58444, "currency": "JPY", "status": "pending", "created_at": "2026-11-30T17:35:01-08:00", "updated_at": "2026-12-01T01:46:01Z"}
+{"order_id": "O003053", "customer_id": "C0200", "amount": 334.46, "currency": "USD", "status": "completed", "created_at": 1796104114000, "updated_at": "2026-12-01T06:07:34Z"}
+{"order_id": "O003280", "customer_id": "C0138", "amount": 421.63, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T03:48:43Z", "updated_at": "2026-12-01T04:33:43Z"}
+{"order_id": "O003047", "customer_id": "C0141", "amount": 330.8, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T12:15:51Z", "updated_at": "2026-12-01T12:47:51Z"}
+{"order_id": "O003019", "customer_id": "C0117", "amount": "276.73", "currency": "USD", "status": "completed", "created_at": "2026-12-01T13:05:01+09:00", "updated_at": "2026-12-01T04:25:01Z"}
+{"order_id": "O003327", "customer_id": "C0129", "amount": 70414, "currency": "jpy", "status": "completed", "created_at": "2026-12-01T11:16:11Z", "updated_at": "2026-12-01T11:22:11Z"}
+{"order_id": "O003249", "customer_id": "C0206", "amount": 249.34, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T11:31:20-08:00", "updated_at": "2026-12-01T20:22:20Z"}
+{"order_id": "O003110", "customer_id": "C0005", "amount": 336.75, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T13:59:07Z", "updated_at": "2026-12-01T15:17:07Z"}
+{"order_id": "O003193", "customer_id": "C0139", "amount": 7.37, "currency": "USD", "status": "completed", "created_at": "2026-12-01T20:26:56+09:00", "updated_at": "2026-12-01T11:27:56Z"}
+{"order_id": "O003080", "customer_id": "C0032", "amount": 2254.25, "currency": "USD", "status": "completed", "created_at": 1796112362000, "updated_at": "2026-12-01T09:19:02Z"}
+{"order_id": "O003378", "customer_id": "C0033", "amount": "370.65", "currency": "GBP", "status": "completed", "created_at": "2026-12-01T12:32:04Z", "updated_at": "2026-12-01T13:58:04Z"}
+{"order_id": "O003045", "customer_id": "C0039", "amount": "142.18", "currency": "gbp", "status": "completed", "created_at": "2026-12-01T20:28:24Z", "updated_at": "2026-12-01T21:09:24Z"}
+{"order_id": "O003330", "customer_id": "C0204", "amount": 1305.55, "currency": "USD", "status": "pending", "created_at": "2026-12-01T09:07:03Z", "updated_at": "2026-12-01T09:41:03Z"}
+{"order_id": "O003150", "customer_id": "C0176", "amount": "20.71", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T22:34:50Z", "updated_at": "2026-12-01T23:11:50Z"}
+{"order_id": "O003380", "customer_id": "C0201", "amount": "262.48", "currency": "USD", "status": "completed", "created_at": "2026-12-01T08:10:13+02:00", "updated_at": "2026-12-01T06:46:13Z"}
+{"order_id": "O003013", "customer_id": "C0138", "amount": 134.12, "currency": "USD", "status": "completed", "created_at": "2026-12-01 16:53:40", "updated_at": "2026-12-01T18:04:40Z"}
+{"order_id": "O002859", "customer_id": "C0112", "amount": 424.21, "currency": "USD", "status": "refunded", "created_at": "2026-11-18T08:45:24Z", "updated_at": "2026-12-01T12:51:44Z"}
+{"order_id": "O003055", "customer_id": "C0138", "amount": 221.57, "currency": "GBP", "status": "completed", "created_at": 1796115237000, "updated_at": "2026-12-01T09:43:57Z"}
+{"order_id": "O003098", "customer_id": "C0097", "amount": 452.76, "currency": "USD", "status": "refunded", "created_at": "2026-12-02T07:38:18+09:00", "updated_at": "2026-12-02T00:07:18Z"}
+{"order_id": "O003354", "customer_id": "C0119", "amount": 431.24, "currency": " EUR ", "status": "cancelled", "created_at": "2026-12-01 23:32:57", "updated_at": "2026-12-01T23:50:57Z"}
+{"order_id": "O003065", "customer_id": "C0191", "amount": 28.89, "currency": "USD", "status": "completed", "created_at": 1796131168000, "updated_at": "2026-12-01T14:31:28Z"}
+{"order_id": "O003284", "customer_id": "C0114", "amount": 1493.95, "currency": "USD", "status": "completed", "created_at": 1796112824000, "updated_at": "2026-12-01T08:14:44Z"}
+{"order_id": "O003212", "customer_id": "C0099", "amount": "257.72", "currency": "GBP", "status": "completed", "created_at": "2026-11-30T21:25:37-05:00", "updated_at": "2026-12-01T03:05:37Z"}
+{"order_id": "O003005", "customer_id": "C0043", "amount": 178.62, "currency": " GBP ", "status": "completed", "created_at": "2026-12-01T00:47:51Z", "updated_at": "2026-12-01T01:12:51Z"}
+{"order_id": "O003170", "customer_id": "C0199", "amount": 414.79, "currency": "USD", "status": "completed", "created_at": "2026-12-01T12:58:36Z", "updated_at": "2026-12-01T13:12:36Z"}
+{"order_id": "O003161", "customer_id": "C0017", "amount": 209.12, "currency": "gbp", "status": "completed", "created_at": "2026-12-01 12:11:05", "updated_at": "2026-12-01T12:33:05Z"}
+{"order_id": "O003332", "customer_id": "C0124", "amount": 235.07, "currency": "USD", "status": "completed", "created_at": "2026-12-01T02:49:52Z", "updated_at": "2026-12-01T04:19:52Z"}
+{"order_id": "O000091", "customer_id": "C0103", "amount": 13.83, "currency": "eur", "status": "refunded", "created_at": "2026-11-03T07:34:04Z", "updated_at": "2026-12-01T01:20:53Z"}
+{"order_id": "O003299", "customer_id": "C0145", "amount": 108.55, "currency": "EUR", "status": "completed", "created_at": 1796118459000, "updated_at": "2026-12-01T11:12:39Z"}
+{"order_id": "O001188", "customer_id": "C0126", "amount": 1279.32, "currency": "USD", "status": "completed", "created_at": "2026-11-22T18:06:47Z", "updated_at": "2026-11-22T18:25:47Z"}
+{"order_id": "O003159", "customer_id": "C0050", "amount": 186.56, "currency": "USD", "status": "completed", "created_at": "2026-12-01 15:55:04", "updated_at": "2026-12-01T17:04:04Z"}
+{"order_id": "O003283", "customer_id": "C0123", "amount": 37763, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T09:40:47Z", "updated_at": "2026-12-01T10:21:47Z"}
+{"order_id": "O003069", "customer_id": "C0104", "amount": "224.29", "currency": "USD", "status": "completed", "created_at": "2026-12-01T15:00:41Z", "updated_at": "2026-12-01T15:52:41Z"}
+{"order_id": "O003385", "customer_id": "C0125", "amount": "1440.82", "currency": "ILS", "status": "completed", "created_at": "2026-12-01T01:20:34-08:00", "updated_at": "2026-12-01T10:07:34Z"}
+{"order_id": "O001768", "customer_id": "C0142", "amount": 82.16, "currency": "USD", "status": "refunded", "created_at": "2026-11-10T18:35:06Z", "updated_at": "2026-12-01T21:42:40Z"}
+{"order_id": "O003221", "customer_id": "C0110", "amount": 71319, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T19:14:39Z", "updated_at": "2026-12-01T20:31:39Z"}
+{"order_id": "O003105", "customer_id": "C0064", "amount": 146.18, "currency": " USD ", "status": "completed", "created_at": "2026-12-01T15:07:27-05:00", "updated_at": "2026-12-01T21:01:27Z"}
+{"order_id": "O002416", "customer_id": "C0091", "amount": "312.23", "currency": "GBP", "status": "refunded", "created_at": "2026-11-24T13:33:16Z", "updated_at": "2026-12-01T16:30:38Z"}
+{"order_id": "O003324", "customer_id": "C0141", "amount": "51.21", "currency": " EUR ", "status": "cancelled", "created_at": "2026-12-01T20:16:50Z", "updated_at": "2026-12-01T20:52:50Z"}
+{"order_id": "O003291", "customer_id": "C0082", "amount": 393.75, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T06:29:09+02:00", "updated_at": "2026-12-01T05:39:09Z"}
+{"order_id": "O003134", "customer_id": "C0045", "amount": "692.29", "currency": "ILS", "status": "cancelled", "created_at": "2026-12-01 23:43:37", "updated_at": "2026-12-02T00:06:37Z"}
+{"order_id": "O003334", "customer_id": "C0085", "amount": 447.53, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T10:33:26-08:00", "updated_at": "2026-12-01T19:47:26Z"}
+{"order_id": "O003240", "customer_id": "C0188", "amount": 27.68, "currency": "USD", "status": "completed", "created_at": "2026-12-01T08:36:05-05:00", "updated_at": "2026-12-01T13:49:05Z"}
+{"order_id": "O003118", "customer_id": "C0070", "amount": "947.35", "currency": "ILS", "status": "completed", "created_at": "2026-12-01T14:20:36Z", "updated_at": "2026-12-01T14:48:36Z"}
+{"order_id": "O003203", "customer_id": "C0205", "amount": "63.22", "currency": "EUR", "status": "cancelled", "created_at": "2026-12-01T19:30:35+02:00", "updated_at": "2026-12-01T18:48:35Z"}
+{"order_id": "O003151", "customer_id": "C0044", "amount": 357.35, "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01 21:17:44", "updated_at": "2026-12-01T21:36:44Z"}
+{"order_id": "O003004", "customer_id": "C0024", "amount": 151.12, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T08:05:27Z", "updated_at": "2026-12-01T08:54:27Z"}
+{"order_id": "O003132", "customer_id": "C0023", "amount": 400.15, "currency": "EUR", "status": "pending", "created_at": "2026-12-01 11:15:48", "updated_at": "2026-12-01T11:20:48Z"}
+{"order_id": "O003201", "customer_id": "C0013", "amount": 194.7, "currency": "gbp", "status": "completed", "created_at": "2026-12-01T01:08:12Z", "updated_at": "2026-12-01T01:35:12Z"}
+{"order_id": "O003027", "customer_id": "C0043", "amount": 64.53, "currency": "USD", "status": "completed", "created_at": "2026-12-01T12:46:32Z", "updated_at": "2026-12-01T13:59:32Z"}
+{"order_id": "O003175", "customer_id": "C0127", "amount": 258.15, "currency": "USD", "status": "completed", "created_at": "2026-12-01T07:37:21Z", "updated_at": "2026-12-01T08:02:21Z"}
+{"order_id": "O003014", "customer_id": "C0012", "amount": 5135.62, "currency": "ILS", "status": "refunded", "created_at": "2026-12-02T06:36:21+09:00", "updated_at": "2026-12-01T22:26:21Z"}
+{"order_id": "O003325", "customer_id": "C0155", "amount": "369.81", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T07:28:45Z", "updated_at": "2026-12-01T08:16:45Z"}
+{"order_id": "O003381", "customer_id": "C0141", "amount": 249.28, "currency": "gbp", "status": "completed", "created_at": "2026-12-01T07:37:05Z", "updated_at": "2026-12-01T08:32:05Z"}
+{"order_id": "O003108", "customer_id": "C0092", "amount": "409.96", "currency": "usd", "status": "pending", "created_at": "2026-12-01T12:51:38Z", "updated_at": "2026-12-01T12:58:38Z"}
+{"order_id": "O003026", "customer_id": "C0004", "amount": 470.69, "currency": "ILS", "status": "cancelled", "created_at": "2026-12-01T10:19:15Z", "updated_at": "2026-12-01T10:26:15Z"}
+{"order_id": "O001217", "customer_id": "C0191", "amount": 298.56, "currency": "USD", "status": "refunded", "created_at": "2026-11-12T11:18:16Z", "updated_at": "2026-12-01T20:04:00Z"}
+{"order_id": "O003387", "customer_id": "C0001", "amount": "51.35", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T01:46:53Z", "updated_at": "2026-12-01T02:42:53Z"}
+{"order_id": "O000070", "customer_id": "C0167", "amount": 399.79, "currency": "EUR", "status": "completed", "created_at": "2026-11-13T07:20:12Z", "updated_at": "2026-11-13T08:30:12Z"}
+{"order_id": "O003395", "customer_id": "C0022", "amount": 59742, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T03:23:25Z", "updated_at": "2026-12-01T04:36:25Z"}
+{"order_id": "O003379", "customer_id": "C0071", "amount": 1347.63, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T04:07:39Z", "updated_at": "2026-12-01T05:17:39Z"}
+{"order_id": "O003317", "customer_id": "C0172", "amount": 6527.49, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T17:32:56Z", "updated_at": "2026-12-01T18:02:56Z"}
+{"order_id": "O003030", "customer_id": "C0184", "amount": 238.63, "currency": "USD", "status": "completed", "created_at": 1796133929000, "updated_at": "2026-12-01T15:01:29Z"}
+{"order_id": "O003094", "customer_id": "C0156", "amount": 402.51, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T16:11:23+02:00", "updated_at": "2026-12-01T15:12:23Z"}
+{"order_id": "O003073", "customer_id": "C0119", "amount": "119.01", "currency": "eur", "status": "completed", "created_at": "2026-12-01T12:03:32Z", "updated_at": "2026-12-01T13:16:32Z"}
+{"order_id": "O003034", "customer_id": "C0038", "amount": "370.86", "currency": " GBP ", "status": "completed", "created_at": "2026-11-30T19:39:22-08:00", "updated_at": "2026-12-01T04:32:22Z"}
+{"order_id": "O003312", "customer_id": "C0171", "amount": 364.98, "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:44:47Z", "updated_at": "2026-12-01T04:08:47Z"}
+{"order_id": "O003139", "customer_id": "C0080", "amount": "90.58", "currency": "USD", "status": "completed", "created_at": "2026-12-01T07:08:14Z", "updated_at": "2026-12-01T07:17:14Z"}
+{"order_id": "O003109", "customer_id": "C0149", "amount": 292.99, "currency": " USD ", "status": "completed", "created_at": "2026-12-01T17:30:13+09:00", "updated_at": "2026-12-01T09:19:13Z"}
+{"order_id": "O003181", "customer_id": "C0157", "amount": "39.37", "currency": "USD", "status": "completed", "created_at": "2026-12-01T07:56:35Z", "updated_at": "2026-12-01T08:56:35Z"}
+{"order_id": "O003100", "customer_id": "C0054", "amount": 59.25, "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01 00:51:41", "updated_at": "2026-12-01T01:20:41Z"}
+{"order_id": "O003218", "customer_id": "C0074", "amount": 346.35, "currency": "USD", "status": "completed", "created_at": "2026-12-01T03:55:12Z", "updated_at": "2026-12-01T04:04:12Z"}
+{"order_id": "O003337", "customer_id": "C0138", "amount": "2,192.38", "currency": "USD", "status": "completed", "created_at": "2026-12-01T05:51:35Z", "updated_at": "2026-12-01T06:43:35Z"}
+{"order_id": "O003044", "customer_id": "C0039", "amount": "357.17", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T04:18:41+02:00", "updated_at": "2026-12-01T03:44:41Z"}
+{"order_id": "O003162", "customer_id": "C0043", "amount": "11.16", "currency": "usd", "status": "completed", "created_at": "2026-12-01T05:19:00-05:00", "updated_at": "2026-12-01T11:31:00Z"}
+{"order_id": "O003133", "customer_id": "C0193", "amount": "264.69", "currency": "USD", "status": "completed", "created_at": "2026-12-01T17:47:48+09:00", "updated_at": "2026-12-01T08:57:48Z"}
+{"order_id": "O003389", "customer_id": "C0172", "amount": 232.96, "currency": "USD", "status": "completed", "created_at": "2026-12-01T23:34:56Z", "updated_at": "2026-12-02T00:14:56Z"}
+{"order_id": "O003113", "customer_id": "C0131", "amount": 282.47, "currency": "GBP", "status": "cancelled", "created_at": "2026-12-01T18:49:02Z", "updated_at": "2026-12-01T20:06:02Z"}
+{"order_id": "O003273", "customer_id": "C0131", "amount": "16,860.00", "currency": " JPY ", "status": "completed", "created_at": "2026-12-01T07:55:13Z", "updated_at": "2026-12-01T08:15:13Z"}
+{"order_id": "O003049", "customer_id": "C0060", "amount": 316.21, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:05:11Z", "updated_at": "2026-12-01T09:30:11Z"}
+{"order_id": "O002084", "customer_id": "C0107", "amount": 423.16, "currency": "EUR", "status": "refunded", "created_at": "2026-11-25T19:24:04Z", "updated_at": "2026-12-01T10:34:20Z"}
+{"order_id": "O003167", "customer_id": "C0148", "amount": 478.48, "currency": "USD", "status": "cancelled", "created_at": "2026-12-01T04:14:45Z", "updated_at": "2026-12-01T05:25:45Z"}
+{"order_id": "O003127", "customer_id": "C0044", "amount": 505.37, "currency": "eur", "status": "completed", "created_at": "2026-12-01 10:12:07", "updated_at": "2026-12-01T11:12:07Z"}
+{"order_id": "O003281", "customer_id": "C0156", "amount": 41.61, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 16:44:11", "updated_at": "2026-12-01T17:45:11Z"}
+{"order_id": "O003128", "customer_id": "C0180", "amount": 312.55, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T17:41:48Z", "updated_at": "2026-12-01T18:16:48Z"}
+{"order_id": "O003064", "customer_id": "C0110", "amount": 37323, "currency": "jpy", "status": "completed", "created_at": "2026-12-01T13:31:39Z", "updated_at": "2026-12-01T14:04:39Z"}
+{"order_id": "O003052", "customer_id": "C0032", "amount": 2253.08, "currency": "gbp", "status": "completed", "created_at": "2026-12-01T19:26:55Z", "updated_at": "2026-12-01T19:49:55Z"}
+{"order_id": "O003029", "customer_id": "C0157", "amount": 6182, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T13:24:33Z", "updated_at": "2026-12-01T13:52:33Z"}
+{"order_id": "O003266", "customer_id": "C0090", "amount": "73,575.00", "currency": "JPY", "status": "completed", "created_at": "2026-12-01T15:55:40Z", "updated_at": "2026-12-01T16:04:40Z"}
+{"order_id": "O002885", "customer_id": "C0140", "amount": 326.3, "currency": "USD", "status": "refunded", "created_at": "2026-11-07T06:21:14-08:00", "updated_at": "2026-12-01T00:54:39Z"}
+{"order_id": "O003360", "customer_id": "C0112", "amount": 336.24, "currency": "USD", "status": "completed", "created_at": "2026-11-30T23:52:12-05:00", "updated_at": "2026-12-01T05:16:12Z"}
+{"order_id": "O003043", "customer_id": "C0047", "amount": 201.05, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 22:07:52", "updated_at": "2026-12-01T22:33:52Z"}
+{"order_id": "O003083", "customer_id": "C0024", "amount": 263.86, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T06:53:42Z", "updated_at": "2026-12-01T08:00:42Z"}
+{"order_id": "O003359", "customer_id": "C0198", "amount": 133.39, "currency": "EUR", "status": "cancelled", "created_at": "2026-12-01 10:28:19", "updated_at": "2026-12-01T10:28:19Z"}
+{"order_id": "O003371", "customer_id": "C0149", "amount": 1577.95, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T03:57:05+02:00", "updated_at": "2026-12-01T02:55:05Z"}
+{"order_id": "O003204", "customer_id": "C0133", "amount": 51257, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T18:03:08Z", "updated_at": "2026-12-01T19:07:08Z"}
+{"order_id": "O003397", "customer_id": "C0041", "amount": 181.97, "currency": "USD", "status": "completed", "created_at": "2026-12-01T00:09:09Z", "updated_at": "2026-12-01T01:28:09Z"}
+{"order_id": "O000318", "customer_id": "C0031", "amount": 1760.19, "currency": "ILS", "status": "pending", "created_at": "2026-11-23T22:49:15Z", "updated_at": "2026-11-24T00:06:15Z"}
+{"order_id": "O003153", "customer_id": "C0088", "amount": 495.44, "currency": "USD", "status": "completed", "created_at": "2026-12-01T22:58:26Z", "updated_at": "2026-12-01T23:01:26Z"}
+{"order_id": "O003406", "customer_id": "C0047", "amount": 456.52, "currency": "USD", "status": "completed", "created_at": "2026-11-29T04:34:31Z", "updated_at": "2026-12-01T12:12:55Z"}
+{"order_id": "O003252", "customer_id": "C0018", "amount": "229.99", "currency": "USD", "status": "completed", "created_at": "2026-12-01T18:14:11Z", "updated_at": "2026-12-01T18:56:11Z"}
+{"order_id": "O003260", "customer_id": "C0006", "amount": "1,087.34", "currency": " ILS ", "status": "cancelled", "created_at": "2026-12-01T00:44:57Z", "updated_at": "2026-12-01T01:19:57Z"}
+{"order_id": "O003346", "customer_id": "C0136", "amount": 34872, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T21:22:45Z", "updated_at": "2026-12-01T22:06:45Z"}
+{"order_id": "O003292", "customer_id": "C0104", "amount": 430.79, "currency": "ils", "status": "pending", "created_at": "2026-12-01T20:02:42Z", "updated_at": "2026-12-01T20:15:42Z"}
+{"order_id": "O003142", "customer_id": "C0082", "amount": "284.00", "currency": "EUR", "status": "completed", "created_at": "2026-12-01T04:11:54-08:00", "updated_at": "2026-12-01T12:54:54Z"}
+{"order_id": "O003278", "customer_id": "C0186", "amount": 212.08, "currency": "GBP", "status": "pending", "created_at": "2026-12-01T04:27:45Z", "updated_at": "2026-12-01T05:39:45Z"}
+{"order_id": "O003358", "customer_id": "C0037", "amount": 117.11, "currency": "USD", "status": "completed", "created_at": "2026-12-01T01:38:49Z", "updated_at": "2026-12-01T02:22:49Z"}
+{"order_id": "O000281", "customer_id": "C0080", "amount": 223.09, "currency": "eur", "status": "refunded", "created_at": "2026-11-19T08:31:57Z", "updated_at": "2026-12-01T06:14:46Z"}
+{"order_id": "O003243", "customer_id": "C0109", "amount": "93.75", "currency": "GBP", "status": "completed", "created_at": "2026-12-01T10:04:17Z", "updated_at": "2026-12-01T10:46:17Z"}
+{"order_id": "O003180", "customer_id": "C0086", "amount": 324.54, "currency": "USD", "status": "pending", "created_at": "2026-12-01T19:48:59Z", "updated_at": "2026-12-01T20:57:59Z"}
+{"order_id": "O003104", "customer_id": "C0059", "amount": 449.49, "currency": "EUR", "status": "completed", "created_at": 1796102275000, "updated_at": "2026-12-01T06:47:55Z"}
+{"order_id": "O003058", "customer_id": "C0193", "amount": 98.25, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:08:22-08:00", "updated_at": "2026-12-01T17:53:22Z"}
+{"order_id": "O003259", "customer_id": "C0159", "amount": 1460.54, "currency": "usd", "status": "completed", "created_at": "2026-12-01T14:59:41Z", "updated_at": "2026-12-01T16:22:41Z"}
+{"order_id": "O003149", "customer_id": "C0169", "amount": 399.53, "currency": "eur", "status": "completed", "created_at": "2026-12-01T15:43:20Z", "updated_at": "2026-12-01T15:54:20Z"}
+{"order_id": "O003356", "customer_id": "C0142", "amount": 928.72, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T10:28:50-05:00", "updated_at": "2026-12-01T16:25:50Z"}
+{"order_id": "O003301", "customer_id": "C0192", "amount": 132.48, "currency": "USD", "status": "completed", "created_at": "2026-12-01 07:34:30", "updated_at": "2026-12-01T07:41:30Z"}
+{"order_id": "O003339", "customer_id": "C0167", "amount": 432.17, "currency": "USD", "status": "completed", "created_at": "2026-12-01T22:54:35Z", "updated_at": "2026-12-01T23:18:35Z"}
+{"order_id": "O003036", "customer_id": "C0178", "amount": 179.32, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T02:07:59Z", "updated_at": "2026-12-01T02:54:59Z"}
+{"order_id": "O000694", "customer_id": "C0127", "amount": 457.63, "currency": "USD", "status": "refunded", "created_at": "2026-11-24T02:47:02Z", "updated_at": "2026-12-01T18:38:32Z"}
+{"order_id": "O003375", "customer_id": "C0009", "amount": "31374.00", "currency": "JPY", "status": "pending", "created_at": "2026-12-01T12:11:57Z", "updated_at": "2026-12-01T12:24:57Z"}
+{"order_id": "O003196", "customer_id": "C0097", "amount": 26043, "currency": "JPY", "status": "completed", "created_at": "2026-12-01 11:50:12", "updated_at": "2026-12-01T13:03:12Z"}
+{"order_id": "O003184", "customer_id": "C0088", "amount": 277.89, "currency": "USD", "status": "pending", "created_at": "2026-12-01T16:09:12Z", "updated_at": "2026-12-01T16:14:12Z"}
+{"order_id": "O003040", "customer_id": "C0148", "amount": "225.47", "currency": "USD", "status": "completed", "created_at": "2026-12-01T00:47:44Z", "updated_at": "2026-12-01T01:15:44Z"}
+{"order_id": "O003192", "customer_id": "C0076", "amount": 223.04, "currency": "usd", "status": "cancelled", "created_at": "2026-12-01T14:40:46Z", "updated_at": "2026-12-01T15:22:46Z"}
+{"order_id": "O001659", "customer_id": "C0152", "amount": 233.15, "currency": "USD", "status": "refunded", "created_at": "2026-11-20T22:33:33Z", "updated_at": "2026-12-01T03:05:42Z"}
+{"order_id": "O000346", "customer_id": "C0179", "amount": 221.48, "currency": " USD ", "status": "refunded", "created_at": "2026-11-02T07:18:03+02:00", "updated_at": "2026-12-01T14:54:02Z"}
+{"order_id": "O003383", "customer_id": "C0207", "amount": 25.52, "currency": "USD", "status": "pending", "created_at": "2026-12-01T14:55:31+09:00", "updated_at": "2026-12-01T07:08:31Z"}
+{"order_id": "O003413", "customer_id": "C0034", "amount": "260.23", "currency": "USD", "status": "cancelled", "created_at": "2026-11-30T22:26:04+02:00", "updated_at": "2026-12-01T00:39:12Z"}
+{"order_id": "O003370", "customer_id": "C0106", "amount": "180.18", "currency": "GBP", "status": "completed", "created_at": "2026-12-01T15:27:02Z", "updated_at": "2026-12-01T15:48:02Z"}
+{"order_id": "O003403", "customer_id": "C0048", "amount": 1751.03, "currency": "EUR", "status": "completed", "created_at": "2026-11-29T14:28:29Z", "updated_at": "2026-12-01T13:43:36Z"}
+{"order_id": "O000611", "customer_id": "C0156", "amount": 826.01, "currency": "ILS", "status": "refunded", "created_at": "2026-11-06T02:32:03Z", "updated_at": "2026-12-01T16:51:48Z"}
+{"order_id": "O003361", "customer_id": "C0077", "amount": 22428, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T17:16:51Z", "updated_at": "2026-12-01T17:48:51Z"}
+{"order_id": "O003392", "customer_id": "C0176", "amount": 238.28, "currency": "USD", "status": "completed", "created_at": 1796120008000, "updated_at": "2026-12-01T10:24:28Z"}
+{"order_id": "O003025", "customer_id": "C0159", "amount": 877.88, "currency": "usd", "status": "completed", "created_at": "2026-12-01T15:32:07Z", "updated_at": "2026-12-01T16:43:07Z"}
+{"order_id": "O003140", "customer_id": "C0093", "amount": 1285.59, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T09:23:02Z", "updated_at": "2026-12-01T10:25:02Z"}
+{"order_id": "O000482", "customer_id": "C0174", "amount": 106.1, "currency": "USD", "status": "refunded", "created_at": "2026-11-17T17:06:07Z", "updated_at": "2026-12-01T11:59:29Z"}
+{"order_id": "O003141", "customer_id": "C0180", "amount": "1155.61", "currency": "ILS", "status": "completed", "created_at": "2026-12-01T20:43:11+02:00", "updated_at": "2026-12-01T20:00:11Z"}
+{"order_id": "O003279", "customer_id": "C0195", "amount": 454.96, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T18:31:47Z", "updated_at": "2026-12-01T19:27:47Z"}
+{"order_id": "O003060", "customer_id": "C0144", "amount": "364.68", "currency": "GBP", "status": "completed", "created_at": "2026-12-01 10:48:11", "updated_at": "2026-12-01T11:36:11Z"}
+{"order_id": "O003182", "customer_id": "C0055", "amount": 205.04, "currency": "GBP", "status": "completed", "created_at": "2026-12-01T17:11:08Z", "updated_at": "2026-12-01T17:55:08Z"}
+{"order_id": "O003107", "customer_id": "C0025", "amount": 438.86, "currency": "USD", "status": "completed", "created_at": 1796112249000, "updated_at": "2026-12-01T08:16:09Z"}
+{"order_id": "O003261", "customer_id": "C0037", "amount": 1445.31, "currency": "ILS", "status": "completed", "created_at": "2026-12-01T03:26:15Z", "updated_at": "2026-12-01T03:52:15Z"}
+{"order_id": "O003021", "customer_id": "C0150", "amount": 285.45, "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:10:57+09:00", "updated_at": "2026-12-01T07:24:57Z"}
+{"order_id": "O003253", "customer_id": "C0072", "amount": 493.29, "currency": "USD", "status": "completed", "created_at": "2026-12-01T06:57:34Z", "updated_at": "2026-12-01T08:05:34Z"}
+{"order_id": "O003286", "customer_id": "C0146", "amount": 138.63, "currency": "USD", "status": "completed", "created_at": "2026-12-01T00:06:33Z", "updated_at": "2026-12-01T01:22:33Z"}
+{"order_id": "O003357", "customer_id": "C0080", "amount": 244.67, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T04:12:08Z", "updated_at": "2026-12-01T05:30:08Z"}
+{"order_id": "O003391", "customer_id": "C0067", "amount": 347.09, "currency": " USD ", "status": "pending", "created_at": "2026-12-01T18:19:19Z", "updated_at": "2026-12-01T18:59:19Z"}
+{"order_id": "O003409", "customer_id": "C0111", "amount": "1483.41", "currency": "ILS", "status": "pending", "created_at": "2026-11-29T15:47:36Z", "updated_at": "2026-12-01T05:29:33Z"}
+{"order_id": "O002332", "customer_id": "C0137", "amount": "449.16", "currency": "USD", "status": "refunded", "created_at": 1796008568000, "updated_at": "2026-12-01T14:50:55Z"}
+{"order_id": "O003404", "customer_id": "C0161", "amount": "496.39", "currency": "USD", "status": "completed", "created_at": "2026-11-29T10:24:08-05:00", "updated_at": "2026-12-01T21:32:06Z"}
+{"order_id": "O002548", "customer_id": "C0132", "amount": 210.25, "currency": "usd", "status": "completed", "created_at": "2026-11-25T03:15:43Z", "updated_at": "2026-11-25T03:30:43Z"}
+{"order_id": "O003056", "customer_id": "C0165", "amount": 446.75, "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:39:09Z", "updated_at": "2026-12-01T11:52:09Z"}
+{"order_id": "O003095", "customer_id": "C0019", "amount": 250.86, "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:32:35Z", "updated_at": "2026-12-01T12:07:35Z"}
+{"order_id": "O003166", "customer_id": "C0006", "amount": 211.64, "currency": "EUR", "status": "completed", "created_at": 1796093598000, "updated_at": "2026-12-01T03:59:18Z"}
+{"order_id": "O003311", "customer_id": "C0135", "amount": 68626, "currency": "JPY", "status": "completed", "created_at": "2026-12-01 16:00:12", "updated_at": "2026-12-01T16:05:12Z"}
+{"order_id": "O003372", "customer_id": "C0008", "amount": 280.26, "currency": "GBP", "status": "completed", "created_at": "2026-12-01 21:58:05", "updated_at": "2026-12-01T22:46:05Z"}
+{"order_id": "O003016", "customer_id": "C0114", "amount": "78.20", "currency": "GBP", "status": "completed", "created_at": "2026-12-01T12:01:47Z", "updated_at": "2026-12-01T12:55:47Z"}
+{"order_id": "O003306", "customer_id": "C0098", "amount": "435.66", "currency": "USD", "status": "completed", "created_at": "2026-12-01T11:10:07-08:00", "updated_at": "2026-12-01T19:10:07Z"}
+{"order_id": "O003003", "customer_id": "C0083", "amount": 34.09, "currency": "eur", "status": "completed", "created_at": "2026-12-01T05:41:01Z", "updated_at": "2026-12-01T06:46:01Z"}
+{"order_id": "O003172", "customer_id": "C0062", "amount": 201.63, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T12:51:49-08:00", "updated_at": "2026-12-01T22:19:49Z"}
+{"order_id": "O001186", "customer_id": "C0062", "amount": 393.9, "currency": "USD", "status": "completed", "created_at": "2026-11-30T04:56:05+02:00", "updated_at": "2026-11-30T03:27:05Z"}
+{"order_id": "O003173", "customer_id": "C0125", "amount": "108.55", "currency": "USD", "status": "completed", "created_at": "2026-12-01 14:17:37", "updated_at": "2026-12-01T14:44:37Z"}
+{"order_id": "O001651", "customer_id": "C0139", "amount": 448.43, "currency": "USD", "status": "refunded", "created_at": "2026-11-16T12:19:36+09:00", "updated_at": "2026-12-01T11:57:12Z"}
+{"order_id": "O003348", "customer_id": "C0074", "amount": 263.69, "currency": "gbp", "status": "completed", "created_at": "2026-12-01T14:39:29Z", "updated_at": "2026-12-01T16:09:29Z"}
+{"order_id": "O001870", "customer_id": "C0081", "amount": 302.5, "currency": "GBP", "status": "refunded", "created_at": "2026-11-26T06:58:47Z", "updated_at": "2026-12-01T10:29:50Z"}
+{"order_id": "O003321", "customer_id": "C0168", "amount": 38.63, "currency": "USD", "status": "pending", "created_at": "2026-12-01T17:44:02Z", "updated_at": "2026-12-01T18:47:02Z"}
+{"order_id": "O003123", "customer_id": "C0147", "amount": 1445.74, "currency": "ILS", "status": "completed", "created_at": 1796129337000, "updated_at": "2026-12-01T13:15:57Z"}
+{"order_id": "O003326", "customer_id": "C0106", "amount": 162.48, "currency": " USD ", "status": "completed", "created_at": "2026-12-01 02:09:53", "updated_at": "2026-12-01T03:24:53Z"}
+{"order_id": "O003089", "customer_id": "C0046", "amount": "43.62", "currency": "gbp", "status": "completed", "created_at": "2026-12-01T18:07:47Z", "updated_at": "2026-12-01T19:32:47Z"}
+{"order_id": "O003085", "customer_id": "C0189", "amount": 32.81, "currency": "USD", "status": "completed", "created_at": "2026-11-30T19:20:43-08:00", "updated_at": "2026-12-01T04:34:43Z"}
+{"order_id": "O003057", "customer_id": "C0094", "amount": 257.55, "currency": "USD", "status": "completed", "created_at": "2026-12-01 18:57:00", "updated_at": "2026-12-01T19:33:00Z"}
+{"order_id": "O002881", "customer_id": "C0173", "amount": 7.32, "currency": "USD", "status": "refunded", "created_at": "2026-11-22T06:46:57-05:00", "updated_at": "2026-12-01T13:44:17Z"}
+{"order_id": "O001346", "customer_id": "C0140", "amount": 90.57, "currency": "GBP", "status": "refunded", "created_at": "2026-11-29T08:06:17Z", "updated_at": "2026-12-01T19:11:18Z"}
+{"order_id": "O003270", "customer_id": "C0047", "amount": 336.45, "currency": "USD", "status": "cancelled", "created_at": "2026-12-01T09:45:08+09:00", "updated_at": "2026-12-01T02:11:08Z"}
+{"order_id": "O003294", "customer_id": "C0027", "amount": 7.41, "currency": "usd", "status": "completed", "created_at": "2026-12-01T12:46:51-08:00", "updated_at": "2026-12-01T20:47:51Z"}
+{"order_id": "O000961", "customer_id": "C0120", "amount": 264.75, "currency": "USD", "status": "refunded", "created_at": "2026-11-17T22:51:56Z", "updated_at": "2026-12-01T08:19:09Z"}
+{"order_id": "O000387", "customer_id": "C0180", "amount": "291.56", "currency": "EUR", "status": "completed", "created_at": "2026-11-06T18:09:26-08:00", "updated_at": "2026-12-01T15:04:10Z"}
+{"order_id": "O003376", "customer_id": "C0169", "amount": 52.94, "currency": "usd", "status": "completed", "created_at": "2026-12-01 12:57:00", "updated_at": "2026-12-01T13:26:00Z"}
+{"order_id": "O003076", "customer_id": "C0102", "amount": 372.68, "currency": "USD", "status": "completed", "created_at": "2026-12-01T09:54:49-05:00", "updated_at": "2026-12-01T15:23:49Z"}
+{"order_id": "O003002", "customer_id": "C0115", "amount": "288.09", "currency": "USD", "status": "completed", "created_at": "2026-12-01 07:42:46", "updated_at": "2026-12-01T08:56:46Z"}
+{"order_id": "O003160", "customer_id": "C0076", "amount": 467.6, "currency": " USD ", "status": "completed", "created_at": 1796110875000, "updated_at": "2026-12-01T08:58:15Z"}
+{"order_id": "O003265", "customer_id": "C0136", "amount": 49.07, "currency": "USD", "status": "completed", "created_at": "2026-12-02T00:11:12+02:00", "updated_at": "2026-12-01T22:36:12Z"}
+{"order_id": "O003402", "customer_id": "C0041", "amount": 2897.35, "currency": "usd", "status": "completed", "created_at": "2026-11-30T02:47:07Z", "updated_at": "2026-12-01T02:22:57Z"}
+{"order_id": "O002476", "customer_id": "C0101", "amount": 203.41, "currency": "usd", "status": "completed", "created_at": "2026-11-04T04:02:03Z", "updated_at": "2026-11-04T04:12:03Z"}
+{"order_id": "O003285", "customer_id": "C0042", "amount": 543.72, "currency": "EUR", "status": "completed", "created_at": "2026-12-01T01:40:32Z", "updated_at": "2026-12-01T02:12:32Z"}
+{"order_id": "O003091", "customer_id": "C0100", "amount": 123.15, "currency": "EUR", "status": "completed", "created_at": "2026-12-01 03:54:07", "updated_at": "2026-12-01T04:36:07Z"}
+{"order_id": "O001103", "customer_id": "C0188", "amount": 385.15, "currency": "USD", "status": "completed", "created_at": "2026-11-05T05:47:32Z", "updated_at": "2026-11-05T06:50:32Z"}
+{"order_id": "O003126", "customer_id": "C0092", "amount": 390.75, "currency": "USD", "status": "completed", "created_at": "2026-12-01T16:49:24Z", "updated_at": "2026-12-01T17:10:24Z"}
+{"order_id": "O003179", "customer_id": "C0006", "amount": 23246, "currency": "jpy", "status": "completed", "created_at": "2026-12-01T05:03:16Z", "updated_at": "2026-12-01T05:38:16Z"}
+{"order_id": "O003344", "customer_id": "C0056", "amount": 86.63, "currency": "eur", "status": "refunded", "created_at": "2026-12-01T14:20:09Z", "updated_at": "2026-12-01T15:38:09Z"}
+{"order_id": "O003298", "customer_id": "C0055", "amount": 22.69, "currency": " USD ", "status": "completed", "created_at": 1796134222000, "updated_at": "2026-12-01T14:13:22Z"}
+{"order_id": "O003318", "customer_id": "C0053", "amount": "72,469.00", "currency": "JPY", "status": "completed", "created_at": "2026-12-01T11:43:02Z", "updated_at": "2026-12-01T12:38:02Z"}
+{"order_id": "O003314", "customer_id": "C0087", "amount": 30733, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T04:53:59Z", "updated_at": "2026-12-01T06:00:59Z"}
+{"order_id": "O003070", "customer_id": "C0058", "amount": "49.64", "currency": "USD", "status": "completed", "created_at": "2026-12-01 02:57:58", "updated_at": "2026-12-01T03:12:58Z"}
+{"order_id": "O003088", "customer_id": "C0195", "amount": 152.15, "currency": "GBP", "status": "pending", "created_at": "2026-12-01T13:42:42Z", "updated_at": "2026-12-01T14:26:42Z"}
+{"order_id": "O000306", "customer_id": "C0042", "amount": 88.39, "currency": "USD", "status": "refunded", "created_at": 1795434692000, "updated_at": "2026-12-01T21:24:14Z"}
+{"order_id": "O003174", "customer_id": "C0054", "amount": 323.93, "currency": "USD", "status": "completed", "created_at": "2026-12-01T02:14:34Z", "updated_at": "2026-12-01T03:14:34Z"}
+{"order_id": "O003207", "customer_id": "C0063", "amount": "268.61", "currency": "USD", "status": "completed", "created_at": "2026-12-01T10:11:44-08:00", "updated_at": "2026-12-01T19:08:44Z"}
+{"order_id": "O003394", "customer_id": "C0097", "amount": 292.59, "currency": " USD ", "status": "completed", "created_at": "2026-12-01T16:09:57+09:00", "updated_at": "2026-12-01T07:12:57Z"}
+{"order_id": "O003037", "customer_id": "C0132", "amount": 53999, "currency": "JPY", "status": "completed", "created_at": "2026-12-01T14:00:44Z", "updated_at": "2026-12-01T15:23:44Z"}
+{"order_id": "O003355", "customer_id": "C0174", "amount": 377.97, "currency": "ILS", "status": "completed", "created_at": 1796156729000, "updated_at": "2026-12-01T21:42:29Z"}

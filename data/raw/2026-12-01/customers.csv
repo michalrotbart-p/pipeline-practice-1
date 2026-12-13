@@ -1,0 +1,17 @@
+customer_id,email,full_name,country,signup_date,updated_at
+C0201,  Ari.Cohen201@Example.Com ,Ari Cohen,JP,2026-05-05,2026-12-01T07:20:26Z
+C0202,Yuki.Brown202@example.com,Yuki Brown,DE,2024-04-09,2026-12-01T05:54:19Z
+C0203,Noa.Katz203@example.com,Noa Katz,DE,2024-01-17,2026-12-01T18:35:49Z
+C0204,MAYA.SCHMIDT204@EXAMPLE.COM,Maya Schmidt,USA,2025-03-21,2026-12-01T10:04:46Z
+C0205,Sofia.Muller205@example.com,Sofia Muller,GB,2024-08-23,2026-12-01T02:53:09Z
+C0206,  Kai.Smith206@Example.Com ,Kai Smith,France,2024-06-28,2026-12-01T22:52:51Z
+C0207,Lena.Tanaka207@example.com,Lena Tanaka,France,2024-03-08,2026-12-01T02:00:57Z
+C0208,Ari.Levi208@example.com,Ari Levi,Germany,2026-06-04,2026-12-01T14:54:36Z
+C0209,Ruth.Schmidt209@example.com,Ruth Schmidt,United Kingdom,Jul 09 2024,2026-12-01T01:20:06Z
+C0210,Maya.Katz210@example.com,Maya Katz,de,Jan 05 2024,2026-12-01T18:46:24Z
+C0019,ruth.tanaka19@mail.example.org,Ruth Tanaka,US,2024-02-10,2026-12-01T13:53:09Z
+C0031,noa.martin31@mail.example.org,Noa Martin,Germany,2025-07-14,2026-12-01T02:13:42Z
+C0092,  Omer.Tanaka92@Example.Com ,Omer Tanaka,United States,2025-08-15,2026-12-01T16:15:15Z
+C0183,maya.green183@mail.example.org,Maya Green,de,2024-01-22,2026-12-01T19:18:55Z
+C0063,maya.cohen63@mail.example.org,Maya Cohen,Israel,2025-05-16,2026-12-01T04:53:32Z
+C0083,Ruth.Martin83@example.com,Ruth Martin,us,2025-09-01,2026-12-01T22:32:23Z
