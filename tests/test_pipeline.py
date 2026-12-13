@@ -140,14 +140,34 @@ def test_pipeline_removes_stale_summary_keys_after_upsert(tmp_path: Path) -> Non
     assert customer_summary == [(0, 0.0)]
 
 
-def test_non_numeric_order_amount_raises_with_row_context(tmp_path: Path) -> None:
+@pytest.mark.parametrize(
+    ("amount", "expected"), [("10.0", 10.0), ("1,234.56", 1234.56)]
+)
+def test_numeric_string_order_amount_is_converted(
+    tmp_path: Path, amount: str, expected: float
+) -> None:
     data_dir = tmp_path / "raw"
-    _write_batch(data_dir / "2026-11-30", order_amount="10.0")
+    _write_batch(data_dir / "2026-11-30", order_amount=amount)
+    database = tmp_path / "orders.db"
+    _prepare_database(database)
+
+    pipeline.run_pipeline(data_dir, "2026-11-30", database)
+    with sqlite3.connect(database) as connection:
+        saved_amount = connection.execute(
+            "SELECT amount, typeof(amount) FROM orders_current"
+        ).fetchone()
+
+    assert saved_amount == (expected, "real")
+
+
+def test_unparseable_order_amount_raises_with_row_context(tmp_path: Path) -> None:
+    data_dir = tmp_path / "raw"
+    _write_batch(data_dir / "2026-11-30", order_amount="not-a-number")
     database = tmp_path / "orders.db"
     _prepare_database(database)
 
     with pytest.raises(
-        ValueError, match=r"orders\.jsonl:1: amount must be a JSON number"
+        ValueError, match=r"orders\.jsonl:1: amount must be a number or numeric string"
     ):
         pipeline.run_pipeline(data_dir, "2026-11-30", database)
 

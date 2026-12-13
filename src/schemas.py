@@ -83,9 +83,17 @@ def order(
     )
 
     amount = row.get("amount")
-    if isinstance(amount, bool) or not isinstance(amount, (int, float)):
-        raise ValueError(f"{source}:{line}: amount must be a JSON number")
-    amount = float(amount)
+    if isinstance(amount, str):
+        try:
+            amount = float(amount.replace(",", "").strip())
+        except ValueError as error:
+            raise ValueError(
+                f"{source}:{line}: amount must be a number or numeric string"
+            ) from error
+    elif isinstance(amount, bool) or not isinstance(amount, (int, float)):
+        raise ValueError(f"{source}:{line}: amount must be a number or numeric string")
+    else:
+        amount = float(amount)
     if not math.isfinite(amount) or amount < 0:
         raise ValueError(f"{source}:{line}: amount must be a finite non-negative number")
 

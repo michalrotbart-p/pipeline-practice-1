@@ -77,10 +77,13 @@ written to SQLite in batches of up to 5,000 records. Row type checks are in
 `customer_summary` are rebuilt from current state after each run.
 
 Rows with unexpected field types or malformed timestamps fail with file and
-row context instead of being silently coerced. Only positive, completed orders
-contribute to revenue. FX uses the latest available rate on or before the order
-date (including weekends); country labels are normalized to ISO-style country
-codes, with unknown countries recorded as `UNKNOWN`.
+row context. Numeric amount strings are converted to floats; only positive,
+completed orders contribute to revenue. FX uses the latest available rate on
+or before the order date (including weekends); country labels are normalized
+to ISO-style country codes, with unknown countries recorded as `UNKNOWN`.
+
+FX rate rows include an `updated_at` timestamp so revised rates can replace
+older values for the same date and currency.
 
 ## What we'll talk about at the end
 
