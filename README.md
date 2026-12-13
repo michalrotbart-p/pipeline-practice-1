@@ -48,6 +48,40 @@ python mock_api/server.py
 Then fetch rates from `http://localhost:8000` instead of the CSV. See `mock_api/README.md`.
 The API is not very reliable.
 
+## Python pipeline
+
+Run migrations before processing a new database. Each pipeline run processes
+one batch folder:
+
+```bash
+python -m src.migrations --database output/orders.db
+python -m src.pipeline --batch 2026-11-30
+python -m src.pipeline --batch 2026-12-01
+```
+
+The pipeline writes `output/orders.db` and logs when it finishes. It keeps one
+SQLite connection open for the run and closes it on success or failure. State
+records are replaced only by newer `updated_at` values. Summary tables are
+rebuilt from current state after each batch.
+
+Database tables are created by numbered SQL files in `migrations/`. Add a new
+numbered migration for future schema changes; do not edit an already-applied
+migration. CI applies migrations before running the pipeline and tests. The
+pipeline expects an existing compatible schema and fails if it is missing or
+incompatible. Fixed country codes and supported FX currencies are in
+`src/fixtures.py`.
+
+SQL statements are kept in `src/sql_queries.py`. Input files are streamed and
+written to SQLite in batches of up to 5,000 records. Row type checks are in
+`src/schemas.py`. State tables are upserted; `daily_revenue` and
+`customer_summary` are rebuilt from current state after each run.
+
+Rows with unexpected field types or malformed timestamps fail with file and
+row context instead of being silently coerced. Only positive, completed orders
+contribute to revenue. FX uses the latest available rate on or before the order
+date (including weekends); country labels are normalized to ISO-style country
+codes, with unknown countries recorded as `UNKNOWN`.
+
 ## What we'll talk about at the end
 
 - The assumptions you made and why
